@@ -1,0 +1,35 @@
+{
+  "id": "2026-204-aws",
+  "source": "aws",
+  "vendor": "aws",
+  "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+  "description": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools\nBulletin ID:\n2026-204-AWS\nScope:\nAWS\nContent Type:\nImportant (requires attention)\nPublication Date:\n11/30/2026 12:00 PM PST\nDescription:\nStrands Agents Tools is a package of pre-built tools for the Strands Agents SDK.\nWe identified\nCVE-2026-137930\n, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type, the tool forwarded the key in the X-API-Key header when the allowlisted host redirected the request to a different host. An actor who can place content that an agent reads, and who knows of a redirect on an allowlisted host to a host they control, might obtain the key. The issue is limited to disclosure of the key.\nImpacted versions:\n< 0.8.8\nResolution:\nUsers should migrate to the http_request tool in the Strands Agents SDK, following the\nmigration guide\n. The http_request tool was deprecated in version 0.8.9, and Strands Agents Tools was deprecated in version 0.9.0. The package will not receive further updates. This issue was addressed in strands-agents-tools version\n0.8.8\n. Users should also ensure any forked or derivative code is patched to incorporate the new fixes, and rotate API keys configured through HTTP_REQUEST_TOKEN_CONFIG on earlier versions.\nWorkarounds:\nIf you cannot upgrade immediately, bind API keys with an auth type that sends them in the Authorization header, which is stripped on cross-host redirects, instead of the api_key auth type.\nReferences:\nCVE-2026-137930\nGHSA-7856-jqx5-q7fv\nPlease email\naws-security@amazon.com\nwith any security questions or concerns.",
+  "published_date": "2026-11-30",
+  "modified_date": "",
+  "severity": "high",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "aws",
+      "product": "Strands Agents Tools is a package of pre-built tools for the Strands Agents SDK.",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-137930"
+      ]
+    }
+  ],
+  "remediations": [],
+  "cves": [
+    "CVE-2026-137930"
+  ],
+  "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
+  "references": [
+    "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/"
+  ]
+}

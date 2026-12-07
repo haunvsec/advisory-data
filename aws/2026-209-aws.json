@@ -1,0 +1,35 @@
+{
+  "id": "2026-209-aws",
+  "source": "aws",
+  "vendor": "aws",
+  "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+  "description": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew\nBulletin ID:\n2026-209-AWS\nScope:\nAWS\nContent Type:\nImportant (requires attention)\nPublication Date:\n12/03/2026 12:00 PM PST\nDescription:\nKiro Crew is an open-source local agent orchestration layer for Kiro CLI that runs agent sessions on a user's machine.\nWe identified\nCVE-2026-144226\n, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected.\nImpacted versions:\n< 0.9.0\nResolution:\nThis issue has been addressed in Kiro Crew version\n0.9.0\n. We recommend upgrading to the latest version and ensuring any forked or derivative code is patched to incorporate the new fixes. After upgrading, users should start Kiro Crew once so existing stores are restricted to the owner. Users whose data directory is in a custom location, or where Kiro Crew reports it cannot restrict the directory, should restrict that directory and any copies of it to the owner, and users on shared hosts should consider rotating credentials used in earlier sessions.\nWorkarounds:\nIf you cannot upgrade immediately, run chmod -R go-rwx ~/.kiro/crew and chmod 700 ~/.kiro to restrict the data directory to the owner. Apply the same commands to a custom KIROCREW_HOME path and to any copies of the directory, and change ownership of root-owned files back to the user first.\nReferences:\nCVE-2026-144226\nGHSA-5q82-hvvc-5gj3\nPlease email\naws-security@amazon.com\nwith any security questions or concerns.",
+  "published_date": "2026-12-03",
+  "modified_date": "",
+  "severity": "high",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "aws",
+      "product": "Amazon Web Services",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-144226"
+      ]
+    }
+  ],
+  "remediations": [],
+  "cves": [
+    "CVE-2026-144226"
+  ],
+  "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
+  "references": [
+    "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/"
+  ]
+}

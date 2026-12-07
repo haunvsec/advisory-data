@@ -3,7 +3,7 @@
   "source": "cisco",
   "vendor": "cisco",
   "title": "Cisco Security Advisories - 2026-10-21",
-  "description": "Merged 15 cisco security advisories published on 2026-10-21. Original advisory IDs: cisco-sa-vcs-static-cred-hr7EWZ8t, cisco-sa-php-october26-Jj384Daq, cisco-sa-voice-hardening-twgbH9e3, cisco-sa-exwy-hardening-FhcqBVcs, cisco-sa-snort3-mime-vulns-bkXjcKkt, cisco-sa-hardening-snort3-ybgmhTQe, cisco-sa-snort3-misc-dos-6mB22qAK, cisco-sa-snort3-gre-JNpMHrTv, cisco-sa-snort3-gtpcodec-dos-Rmecfepz, cisco-sa-snort3-vba-bufdos-jAuFdvn9, cisco-sa-expressway-inf-disc-vvYqgSTS, cisco-sa-cucm-access-PW9e8Jt2, cisco-sa-opensrc-snort3-2fXGJPfe, cisco-sa-asr9k-tUyxcyXN, cisco-sa-sec-client-priv-esc-muF8eZdm\n\nTitles:\n- Cisco Expressway Series Remote Code Execution Vulnerability\n- Vulnerabilities in PHP Affecting Cisco Products: October 2026\n- Cisco Unified Communications Products Security Hardening Release: October 2026\n- Cisco Expressway Series Security Hardening Release: October 2026\n- Multiple Cisco Products Snort 3 SMTP MIME Denial of Service Vulnerability\n- Multiple Cisco Products Snort 3 Security Hardening Release: October 2026\n- Multiple Cisco Products Snort 3 Denial of Service Vulnerabilities\n- Multiple Cisco Products Snort 3 Generic Routing Encapsulation Denial of Service Vulnerability\n- Multiple Cisco Products Snort 3 Denial of Service Vulnerability\n- Multiple Cisco Products Snort 3 Visual Basic for Applications Buffer Overflow Denial of Service Vulnerability\n- Cisco Expressway Series Information Disclosure Vulnerability\n- Cisco Unified Communications Manager Improper Access Control Vulnerability\n- Open Source Snort 3 Control Channel Socket Arbitrary Command Execution Vulnerability\n- Cisco IOS XR Software for ASR 9000 Series Routers IPv4 Unicast Packets Denial of Service Vulnerability\n- Cisco Secure Client Secure Firewall Posture Module Privilege Escalation Vulnerability",
+  "description": "Merged 15 cisco security advisories published on 2026-10-21. Original advisory IDs: cisco-sa-vcs-static-cred-hr7EWZ8t, cisco-sa-php-october26-Jj384Daq, cisco-sa-voice-hardening-twgbH9e3, cisco-sa-exwy-hardening-FhcqBVcs, cisco-sa-snort3-mime-vulns-bkXjcKkt, cisco-sa-hardening-snort3-ybgmhTQe, cisco-sa-snort3-misc-dos-6mB22qAK, cisco-sa-snort3-gre-JNpMHrTv, cisco-sa-snort3-gtpcodec-dos-Rmecfepz, cisco-sa-snort3-vba-bufdos-jAuFdvn9, cisco-sa-expressway-inf-disc-vvYqgSTS, cisco-sa-asr9k-tUyxcyXN, cisco-sa-cucm-access-PW9e8Jt2, cisco-sa-opensrc-snort3-2fXGJPfe, cisco-sa-sec-client-priv-esc-muF8eZdm\n\nTitles:\n- Cisco Expressway Series Remote Code Execution Vulnerability\n- Vulnerabilities in PHP Affecting Cisco Products: October 2026\n- Cisco Unified Communications Products Security Hardening Release: October 2026\n- Cisco Expressway Series Security Hardening Release: October 2026\n- Multiple Cisco Products Snort 3 SMTP MIME Denial of Service Vulnerability\n- Multiple Cisco Products Snort 3 Security Hardening Release: October 2026\n- Multiple Cisco Products Snort 3 Denial of Service Vulnerabilities\n- Multiple Cisco Products Snort 3 Generic Routing Encapsulation Denial of Service Vulnerability\n- Multiple Cisco Products Snort 3 Denial of Service Vulnerability\n- Multiple Cisco Products Snort 3 Visual Basic for Applications Buffer Overflow Denial of Service Vulnerability\n- Cisco Expressway Series Information Disclosure Vulnerability\n- Cisco IOS XR Software for ASR 9000 Series Routers IPv4 Unicast Packets Denial of Service Vulnerability\n- Cisco Unified Communications Manager Improper Access Control Vulnerability\n- Open Source Snort 3 Control Channel Socket Arbitrary Command Execution Vulnerability\n- Cisco Secure Client Secure Firewall Posture Module Privilege Escalation Vulnerability",
   "published_date": "2026-10-21",
   "modified_date": "2026-11-23",
   "severity": "critical",
@@ -46,7 +46,7 @@
     },
     {
       "vendor": "cisco",
-      "product": "Cisco Unity Connection",
+      "product": "Cisco Unified CM",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
@@ -59,7 +59,8 @@
         "CVE-2026-76474",
         "CVE-2026-76478",
         "CVE-2026-76481",
-        "CVE-2026-76479"
+        "CVE-2026-76479",
+        "CVE-2026-76487"
       ]
     },
     {
@@ -82,7 +83,7 @@
     },
     {
       "vendor": "cisco",
-      "product": "Cisco Unified CM",
+      "product": "Cisco Unity Connection",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
@@ -95,8 +96,7 @@
         "CVE-2026-76474",
         "CVE-2026-76478",
         "CVE-2026-76481",
-        "CVE-2026-76479",
-        "CVE-2026-76487"
+        "CVE-2026-76479"
       ]
     },
     {
@@ -123,18 +123,6 @@
     },
     {
       "vendor": "cisco",
-      "product": "CVRFPID-279755",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "",
-      "purl": "",
-      "cves": [
-        "CVE-2026-20011",
-        "CVE-2026-20221"
-      ]
-    },
-    {
-      "vendor": "cisco",
       "product": "CVRFPID-309476",
       "version_range": "",
       "fixed_version": "",
@@ -147,16 +135,14 @@
     },
     {
       "vendor": "cisco",
-      "product": "Cisco Cyber Vision",
+      "product": "CVRFPID-279755",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
       "purl": "",
       "cves": [
-        "CVE-2026-20043",
-        "CVE-2026-20236",
-        "CVE-2026-20291",
-        "CVE-2026-20356"
+        "CVE-2026-20011",
+        "CVE-2026-20221"
       ]
     },
     {
@@ -201,7 +187,21 @@
     },
     {
       "vendor": "cisco",
-      "product": "CVRFPID-278359",
+      "product": "Cisco Cyber Vision",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-20043",
+        "CVE-2026-20236",
+        "CVE-2026-20291",
+        "CVE-2026-20356"
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "product": "CVRFPID-231188",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
@@ -212,7 +212,7 @@
     },
     {
       "vendor": "cisco",
-      "product": "CVRFPID-231188",
+      "product": "CVRFPID-278359",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
@@ -296,9 +296,9 @@
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-gtpcodec-dos-Rmecfepz",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-vba-bufdos-jAuFdvn9",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-expressway-inf-disc-vvYqgSTS",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asr9k-tUyxcyXN",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-access-PW9e8Jt2",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-opensrc-snort3-2fXGJPfe",
-    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asr9k-tUyxcyXN",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sec-client-priv-esc-muF8eZdm"
   ]
 }
