@@ -1,0 +1,35 @@
+{
+  "id": "2026-210-aws",
+  "source": "aws",
+  "vendor": "aws",
+  "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+  "description": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package\nBulletin ID:\n2026-210-AWS\nScope:\nAWS\nContent Type:\nImportant (requires attention)\nPublication Date:\n12/08/2026 11:30 AM PST\nDescription:\nAspire.Hosting.AWS is the AWS integration package for .NET Aspire, used to provision AWS resources from an Aspire application.\nWe identified\nCVE-2026-146623\n, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account.\nImpacted versions:\n>= 13.3.0 AND < 13.7.4\nResolution:\nThis issue has been addressed in Aspire.Hosting.AWS version\n13.7.4\n. We recommend upgrading to the latest version and ensuring any forked or derivative code is patched to incorporate the new fixes.\nWorkarounds:\nIf you cannot upgrade immediately, confirm that the default CDK bootstrap asset S3 bucket in each account and region you provision to exists and is owned by your own account. For example, run the following AWS CLI command with your own account ID and region:\naws s3api head-bucket --bucket cdk-hnb659fds-assets-- --expected-bucket-owner --region\nA successful response confirms that the bucket exists and is owned by your account.\nReferences:\nCVE-2026-146623\nGHSA-rg93-cx6x-p7p6\nAcknowledgement\nWe would like to thank Daniel Grzelak from Plerion for collaborating on this issue through the coordinated vulnerability disclosure process.\nPlease email\naws-security@amazon.com\nwith any security questions or concerns.",
+  "published_date": "2026-12-08",
+  "modified_date": "",
+  "severity": "high",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "aws",
+      "product": "Amazon Web Services",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-146623"
+      ]
+    }
+  ],
+  "remediations": [],
+  "cves": [
+    "CVE-2026-146623"
+  ],
+  "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+  "references": [
+    "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/"
+  ]
+}

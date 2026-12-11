@@ -1,0 +1,69 @@
+{
+  "id": "ALAS2023-2026-3614",
+  "source": "aws-alas",
+  "vendor": "aws",
+  "title": "ALAS2023-2026-3614 (important): expat",
+  "description": "libexpat versions 2.7.2 through 2.8.5 contain an integer overflow vulnerability in expat_realloc() function on 32-bit platforms when computing allocation sizes. Attackers supplying malicious XML to applications parsing with vulnerable libexpat can cause heap buffer overflow, memory corruption, or denial of service. (CVE-2026-102633) libexpat 2.7.2 through 2.9.0 contains a denial of service vulnerability because XML_ParserReset zeroes the direct byte count but never offsets tracked heap allocations. Attackers can submit a large XML document so later documents on the same reset parser fail with XML_ERROR_NO_MEMORY until it is recreated. (CVE-2026-113351) libexpat through 2.9.0 contains a denial of service vulnerability because billion laughs protection in accountingDiffTolerated() in xmlparse.c detects entity amplification too late. Attackers can supply a moderately sized XML document with a large DTD and nested entity expansions to consume tens of seconds of CPU per parse. (CVE-2026-115506) libexpat through 2.9.0 contains a NULL pointer dereference vulnerability in externalEntityInitProcessor2() in lib/xmlparse.c that mishandles the XML_TOK_NONE token from empty input. Attackers who control stream chunking can force an empty non-final first parse on an external entity subparser, causing a later parse to crash the application. (CVE-2026-117610) libexpat through 2.9.0 contains a signed integer overflow vulnerability in storeAtts() in lib/xmlparse.c that allows attackers to trigger out-of-bounds writes via oversized attribute counts. Attackers can supply a multi-gigabyte document with a start tag carrying over 2^30 attributes to overflow attIndex and nPrefixes, crashing applications or corrupting heap memory. (CVE-2026-118370) libexpat through 2.10.0 contains an out-of-bounds read vulnerability in unknown_toUtf8() and unknown_toUtf16() in xmltok.c when handling application-registered unknown encodings. Attackers can supply a document ending in a truncated multibyte sequ",
+  "published_date": "2026-12-10",
+  "modified_date": "2026-12-10",
+  "severity": "high",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "al2023",
+      "product": "Expat",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-102633",
+        "CVE-2026-113351",
+        "CVE-2026-115506",
+        "CVE-2026-117610",
+        "CVE-2026-118370",
+        "CVE-2026-124317",
+        "CVE-2026-128241",
+        "CVE-2026-137992",
+        "CVE-2026-139881",
+        "CVE-2026-141595",
+        "CVE-2026-66046",
+        "CVE-2026-76641",
+        "CVE-2026-76956",
+        "CVE-2026-77214",
+        "CVE-2026-93990"
+      ]
+    }
+  ],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update expat --releasever 2023.12.20261210",
+      "url": ""
+    }
+  ],
+  "cves": [
+    "CVE-2026-102633",
+    "CVE-2026-113351",
+    "CVE-2026-115506",
+    "CVE-2026-117610",
+    "CVE-2026-118370",
+    "CVE-2026-124317",
+    "CVE-2026-128241",
+    "CVE-2026-137992",
+    "CVE-2026-139881",
+    "CVE-2026-141595",
+    "CVE-2026-66046",
+    "CVE-2026-76641",
+    "CVE-2026-76956",
+    "CVE-2026-77214",
+    "CVE-2026-93990"
+  ],
+  "url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3614.html",
+  "references": [
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3614.html"
+  ]
+}

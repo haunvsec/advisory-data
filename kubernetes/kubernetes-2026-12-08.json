@@ -1,0 +1,86 @@
+{
+  "id": "kubernetes-2026-12-08",
+  "source": "kubernetes",
+  "vendor": "kubernetes",
+  "title": "Kubernetes Security Advisories - 2026-12-08",
+  "description": "Merged 2 kubernetes security advisories published on 2026-12-08. Original advisory IDs: CVE-2026-126533, CVE-2026-124275\n\nTitles:\n- crafted owner references can disclose the garbage collector's service account token\n- kube-apiserver remote code execution via data race",
+  "published_date": "2026-12-08",
+  "modified_date": "2026-12-08",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "kubernetes",
+      "product": "Kube-controller-manager v1.37.0 - v1.37.3",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-126533"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "Kube-controller-manager v1.36.0 - v1.36.7",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-126533"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "Kube-controller-manager <= v1.35.11",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-126533"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "K8s.io/client-go v0.37.0 - v0.37.3, v0.36.0 - v0.36.7, <= v0.35.11",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-126533",
+        "CVE-2026-124275"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "Kubernetes",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-124275"
+      ]
+    }
+  ],
+  "remediations": [],
+  "cves": [
+    "CVE-2026-124275",
+    "CVE-2026-126533"
+  ],
+  "url": "https://www.cve.org/cverecord?id=CVE-2026-126533",
+  "references": [
+    "https://www.cve.org/cverecord?id=CVE-2026-126533",
+    "https://github.com/kubernetes/kubernetes/issues/144790",
+    "https://groups.google.com/g/kubernetes-announce/search?q=CVE-2026-126533",
+    "https://www.cve.org/cverecord?id=CVE-2026-124275",
+    "https://github.com/kubernetes/kubernetes/issues/144789",
+    "https://groups.google.com/g/kubernetes-announce/search?q=CVE-2026-124275"
+  ]
+}

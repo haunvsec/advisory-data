@@ -5,7 +5,7 @@
   "title": "Redhat Security Advisories - 2026-12-04",
   "description": "Merged 3 redhat security advisories published on 2026-12-04. Original advisory IDs: RHSA-2026:108700, RHSA-2026:108721, RHSA-2026:108619\n\nTitles:\n- Red Hat Security Advisory: kernel security update",
   "published_date": "2026-12-04",
-  "modified_date": "2026-12-06",
+  "modified_date": "2026-12-10",
   "severity": "critical",
   "cvss_score": null,
   "cvss_vector": null,
@@ -28,7 +28,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -39,7 +39,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -50,18 +50,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-bootwrapper@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=s390x",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -83,7 +72,40 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "purl": "pkg:rpm/redhat/kernel-kdump-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -105,7 +127,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "purl": "pkg:rpm/redhat/python-perf-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -116,7 +138,139 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-ppc64le@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "purl": "pkg:rpm/redhat/kernel-kdump-devel@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/python-perf@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-ppc64@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/bpftool-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/python-perf-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-bootwrapper@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-bootwrapper@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -128,17 +282,6 @@
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
       "purl": "pkg:rpm/redhat/kernel-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=ppc64le",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -171,227 +314,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/bpftool-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/bpftool-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/python-perf@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-s390x@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/python-perf-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-kdump-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/python-perf-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-ppc64@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/python-perf@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-abi-whitelists@3.10.0-1160.173.1.el7?arch=noarch",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/python-perf@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-tools@3.10.0-1160.173.1.el7?arch=ppc64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -413,73 +336,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-bootwrapper@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=ppc64",
+      "purl": "pkg:rpm/redhat/bpftool-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -501,238 +358,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-kdump@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools-libs-devel@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-kdump-devel@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools-libs@3.10.0-1160.173.1.el7?arch=ppc64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools-libs@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=s390x",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=ppc64le",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-ppc64le@3.10.0-1160.173.1.el7?arch=ppc64le",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -754,6 +380,61 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools-libs@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools-libs@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
       "purl": "pkg:rpm/redhat/python-perf-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
       "cves": [
         "CVE-2026-139281"
@@ -765,7 +446,18 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel-tools-libs@3.10.0-1160.173.1.el7?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools-libs-devel@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -787,7 +479,183 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
       "purl": "pkg:rpm/redhat/kernel-tools-libs-devel@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-kdump@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@3.10.0-1160.173.1.el7?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-abi-whitelists@3.10.0-1160.173.1.el7?arch=noarch",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/python-perf@3.10.0-1160.173.1.el7?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=src",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools@3.10.0-1160.173.1.el7?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=ppc64le",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/bpftool@3.10.0-1160.173.1.el7?arch=ppc64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -809,7 +677,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_els:7",
-      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=src",
+      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=ppc64le",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -819,8 +687,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/perf@3.10.0-1160.173.1.el7?arch=s390x",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -830,8 +698,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-tools-libs@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -841,8 +709,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -852,8 +720,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=s390x",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -863,8 +731,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug@3.10.0-1160.173.1.el7?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -874,8 +742,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@3.10.0-1160.173.1.el7?arch=ppc64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -885,8 +753,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-core@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/python-perf@3.10.0-1160.173.1.el7?arch=ppc64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -896,8 +764,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@3.10.0-1160.173.1.el7?arch=ppc64le",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -907,8 +775,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel@3.10.0-1160.173.1.el7?arch=s390x",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -918,8 +786,30 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-s390x@3.10.0-1160.173.1.el7?arch=s390x",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=ppc64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_els:7",
+      "purl": "pkg:rpm/redhat/kernel-devel@3.10.0-1160.173.1.el7?arch=s390x",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -931,6 +821,72 @@
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
       "purl": "pkg:rpm/redhat/kernel-debug-modules@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/python3-perf@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=src",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-305.223.1.el8_4?arch=noarch",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/bpftool@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -952,7 +908,40 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-abi-stablelists@4.18.0-305.223.1.el8_4?arch=noarch",
+      "purl": "pkg:rpm/redhat/bpftool-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -974,6 +963,149 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-305.223.1.el8_4?arch=noarch",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/bpftool-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-abi-stablelists@4.18.0-305.223.1.el8_4?arch=noarch",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-tools@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-tools@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/perf@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
       "purl": "pkg:rpm/redhat/python3-perf@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
@@ -996,29 +1128,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/bpftool-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -1029,40 +1139,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/bpftool-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-modules@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/python3-perf@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=src",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -1084,7 +1161,139 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-abi-stablelists@4.18.0-305.223.1.el8_4?arch=noarch",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/perf@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-devel@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-modules@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
+      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -1106,29 +1315,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/bpftool@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=src",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-305.223.1.el8_4?arch=noarch",
+      "purl": "pkg:rpm/redhat/kernel-core@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -1139,29 +1326,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/perf@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-305.223.1.el8_4?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
       ]
@@ -1194,105 +1359,6 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/perf@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-abi-stablelists@4.18.0-305.223.1.el8_4?arch=noarch",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-devel@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-305.223.1.el8_4?arch=noarch",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=src",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-modules-extra@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
       "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=x86_64",
       "cves": [
         "CVE-2026-139281"
@@ -1303,137 +1369,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.4::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools@4.18.0-305.223.1.el8_4?arch=x86_64",
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
       "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/bpftool-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -1475,153 +1412,6 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/bpftool@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
       "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
@@ -1643,6 +1433,27 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/bpftool@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
       "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
@@ -1664,6 +1475,174 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-tools@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-372.232.1.el8_6?arch=noarch",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-372.232.1.el8_6?arch=noarch",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/perf@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=src",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
       "purl": "pkg:rpm/redhat/python3-perf@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
@@ -1685,133 +1664,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-core@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-modules-extra@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -1852,71 +1705,8 @@
       "product": "Red Hat Enterprise Linux",
       "version_range": "",
       "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-abi-stablelists@4.18.0-372.232.1.el8_6?arch=noarch",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/python3-perf@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -1937,49 +1727,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "purl": "pkg:rpm/redhat/bpftool-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2021,7 +1769,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-372.232.1.el8_6?arch=noarch",
+      "purl": "pkg:rpm/redhat/kernel-debug-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2042,154 +1790,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/bpftool@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=src",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/perf@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-core@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-tools-libs@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2231,7 +1832,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-doc@4.18.0-372.232.1.el8_6?arch=noarch",
+      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2252,7 +1853,28 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-debug-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/perf@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2273,7 +1895,196 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/perf@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-modules-extra@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=src",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debuginfo-common-x86_64@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-core@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/bpftool@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2315,28 +2126,7 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools@4.18.0-372.232.1.el8_6?arch=x86_64",
-      "cves": [
-        "CVE-2026-43020",
-        "CVE-2026-53224",
-        "CVE-2026-53246",
-        "CVE-2026-53254",
-        "CVE-2026-72083",
-        "CVE-2026-72084",
-        "CVE-2026-72099",
-        "CVE-2026-81003",
-        "CVE-2026-89480",
-        "CVE-2026-90011",
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "vendor": "redhat",
-      "product": "Red Hat Enterprise Linux",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=src",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2357,7 +2147,91 @@
       "version_range": "",
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
-      "purl": "pkg:rpm/redhat/kernel-tools-libs@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "purl": "pkg:rpm/redhat/kernel-core@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-core@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/python3-perf-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2379,6 +2253,90 @@
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
       "purl": "pkg:rpm/redhat/kernel-tools-libs@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-modules@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/python3-perf@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-devel@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-abi-stablelists@4.18.0-372.232.1.el8_6?arch=noarch",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
@@ -2400,6 +2358,48 @@
       "fixed_version": "",
       "cpe": "cpe:/o:redhat:rhel_aus:8.6::baseos",
       "purl": "pkg:rpm/redhat/kernel-tools-debuginfo@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel@4.18.0-372.232.1.el8_6?arch=x86_64",
+      "cves": [
+        "CVE-2026-43020",
+        "CVE-2026-53224",
+        "CVE-2026-53246",
+        "CVE-2026-53254",
+        "CVE-2026-72083",
+        "CVE-2026-72084",
+        "CVE-2026-72099",
+        "CVE-2026-81003",
+        "CVE-2026-89480",
+        "CVE-2026-90011",
+        "CVE-2026-139281"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_eus_long_life:8.6::baseos",
+      "purl": "pkg:rpm/redhat/kernel-debug-modules-extra@4.18.0-372.232.1.el8_6?arch=x86_64",
       "cves": [
         "CVE-2026-43020",
         "CVE-2026-53224",
