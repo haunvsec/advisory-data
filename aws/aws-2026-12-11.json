@@ -13,8 +13,8 @@
   "impact_type": "",
   "affected_products": [
     {
-      "vendor": "aws",
-      "product": "2026-212-aws",
+      "vendor": "microsoft",
+      "product": "Microsoft Windows Server",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
@@ -69,17 +69,18 @@
       "cpe": "",
       "purl": "",
       "cves": [
-        "CVE-2026-139849",
+        "CVE-2026-129981",
+        "CVE-2026-132045",
+        "CVE-2026-135194",
         "CVE-2026-137987",
         "CVE-2026-139823",
+        "CVE-2026-139829",
+        "CVE-2026-139839",
+        "CVE-2026-139849",
+        "CVE-2026-141996",
         "CVE-2026-141997",
         "CVE-2026-144348",
-        "CVE-2026-141996",
-        "CVE-2026-135194",
-        "CVE-2026-132045",
-        "CVE-2026-139839",
-        "CVE-2026-139829",
-        "CVE-2026-129981"
+        "CVE-2026-84947"
       ]
     },
     {
@@ -90,17 +91,18 @@
       "cpe": "",
       "purl": "",
       "cves": [
-        "CVE-2026-138000",
-        "CVE-2026-139849",
-        "CVE-2026-137987",
-        "CVE-2026-139823",
-        "CVE-2026-144348",
-        "CVE-2026-141996",
-        "CVE-2026-135194",
+        "CVE-2026-129981",
         "CVE-2026-132045",
-        "CVE-2026-139839",
+        "CVE-2026-135194",
+        "CVE-2026-137987",
+        "CVE-2026-138000",
+        "CVE-2026-139823",
         "CVE-2026-139829",
-        "CVE-2026-129981"
+        "CVE-2026-139839",
+        "CVE-2026-139849",
+        "CVE-2026-141996",
+        "CVE-2026-144348",
+        "CVE-2026-84947"
       ]
     },
     {
@@ -132,6 +134,16 @@
     {
       "type": "Vendor Fix",
       "description": "dnf update nodejs22 --releasever 2023.12.20261211",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update nodejs24 --releasever 2023.12.20261211",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update nodejs26 --releasever 2023.12.20261211",
       "url": ""
     },
     {
@@ -171,7 +183,8 @@
     "CVE-2026-145705",
     "CVE-2026-149916",
     "CVE-2026-150127",
-    "CVE-2026-58577"
+    "CVE-2026-58577",
+    "CVE-2026-84947"
   ],
   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
   "references": [
