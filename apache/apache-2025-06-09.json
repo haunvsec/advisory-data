@@ -3,7 +3,7 @@
   "source": "apache",
   "vendor": "apache",
   "title": "Apache Security Advisories - 2025-06-09",
-  "description": "Merged 3 apache security advisories published on 2025-06-09. Original advisory IDs: apache-kafka-2025-06-09, apache-tomcat-2025-06-09, apache-2025-06-09\n\nTitles:\n- Apache Security Advisories - 2025-06-09",
+  "description": "Merged 2 apache security advisories published on 2025-06-09. Original advisory IDs: apache-tomcat-2025-06-09, apache-2025-06-09\n\nTitles:\n- Apache Security Advisories - 2025-06-09",
   "published_date": "2025-06-09",
   "modified_date": "2025-06-09",
   "severity": "high",
@@ -12,19 +12,6 @@
   "cwe_ids": [],
   "impact_type": "",
   "affected_products": [
-    {
-      "vendor": "apache",
-      "product": "Apache Kafka",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "",
-      "purl": "",
-      "cves": [
-        "CVE-2025-27819",
-        "CVE-2025-27818",
-        "CVE-2025-27817"
-      ]
-    },
     {
       "vendor": "apache",
       "product": "Apache Tomcat",
@@ -39,6 +26,19 @@
         "CVE-2025-49125",
         "CVE-2025-55668"
       ]
+    },
+    {
+      "vendor": "apache",
+      "product": "Apache Kafka",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2025-27819",
+        "CVE-2025-27818",
+        "CVE-2025-27817"
+      ]
     }
   ],
   "remediations": [],
@@ -52,15 +52,15 @@
     "CVE-2025-49125",
     "CVE-2025-55668"
   ],
-  "url": "https://kafka.apache.org/community/cve-list/",
+  "url": "https://tomcat.apache.org/security-11.html",
   "references": [
-    "https://kafka.apache.org/community/cve-list/",
-    "https://kafka.apache.org/community/cve-list/#CVE-2025-27819",
-    "https://kafka.apache.org/community/cve-list/#CVE-2025-27818",
-    "https://kafka.apache.org/community/cve-list/#CVE-2025-27817",
     "https://tomcat.apache.org/security-11.html",
     "https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.8",
     "https://tomcat.apache.org/security-10.html",
-    "https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.42"
+    "https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.42",
+    "https://kafka.apache.org/community/cve-list/",
+    "https://kafka.apache.org/community/cve-list/#CVE-2025-27819",
+    "https://kafka.apache.org/community/cve-list/#CVE-2025-27818",
+    "https://kafka.apache.org/community/cve-list/#CVE-2025-27817"
   ]
 }
