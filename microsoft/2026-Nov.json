@@ -5,13 +5,39 @@
   "title": "November 2026 Security Updates",
   "description": "November 2026 Security Updates",
   "published_date": "2026-11-10",
-  "modified_date": "2026-12-16",
+  "modified_date": "2026-12-17",
   "severity": "critical",
   "cvss_score": 9.9,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
   "cwe_ids": [],
   "impact_type": "",
   "affected_products": [
+    {
+      "vendor": "microsoft",
+      "product": "Microsoft Edge",
+      "version_range": "Microsoft Edge (Chromium-based) Extended Stable",
+      "fixed_version": "156.0.4314.80",
+      "cpe": "cpe:2.3:a:microsoft:edge_chromium:*:*:*:*:extended_stable:*:*:*",
+      "purl": "",
+      "cves": [
+        "CVE-2026-125350"
+      ],
+      "fixed_kb": "Release Notes",
+      "restart_required": "No"
+    },
+    {
+      "vendor": "microsoft",
+      "product": "Microsoft Edge",
+      "version_range": "Microsoft Edge (Chromium-based)",
+      "fixed_version": "157.0.4341.46",
+      "cpe": "cpe:2.3:a:microsoft:edge_chromium:*:*:*:*:*:*:*:*",
+      "purl": "",
+      "cves": [
+        "CVE-2026-125350"
+      ],
+      "fixed_kb": "Release Notes",
+      "restart_required": "No"
+    },
     {
       "vendor": "microsoft",
       "product": "Microsoft Windows 10",
@@ -22280,35 +22306,14 @@
       "fixed_kb": "KB5122880",
       "supercedence": "KB5120240",
       "restart_required": "Yes"
-    },
-    {
-      "vendor": "microsoft",
-      "product": "Microsoft Edge",
-      "version_range": "Microsoft Edge (Chromium-based) Extended Stable",
-      "fixed_version": "156.0.4314.80",
-      "cpe": "cpe:2.3:a:microsoft:edge_chromium:*:*:*:*:extended_stable:*:*:*",
-      "purl": "",
-      "cves": [
-        "CVE-2026-125350"
-      ],
-      "fixed_kb": "Release Notes",
-      "restart_required": "No"
-    },
-    {
-      "vendor": "microsoft",
-      "product": "Microsoft Edge",
-      "version_range": "Microsoft Edge (Chromium-based)",
-      "fixed_version": "157.0.4341.46",
-      "cpe": "cpe:2.3:a:microsoft:edge_chromium:*:*:*:*:*:*:*:*",
-      "purl": "",
-      "cves": [
-        "CVE-2026-125350"
-      ],
-      "fixed_kb": "Release Notes",
-      "restart_required": "No"
     }
   ],
   "remediations": [
+    {
+      "type": "Security Update",
+      "description": "Release Notes",
+      "url": ""
+    },
     {
       "type": "Security Update",
       "description": "Release Notes",
@@ -22433,11 +22438,6 @@
       "type": "Security Update",
       "description": "KB5002945",
       "url": "https://www.microsoft.com/en-us/download/details.aspx?id=108898"
-    },
-    {
-      "type": "Security Update",
-      "description": "Release Notes",
-      "url": ""
     },
     {
       "type": "Security Update",
@@ -22961,6 +22961,7 @@
     }
   ],
   "cves": [
+    "CVE-2026-125350",
     "CVE-2026-100204",
     "CVE-2026-100223",
     "CVE-2026-102200",
@@ -24402,8 +24403,7 @@
     "CVE-2026-97002",
     "CVE-2026-97006",
     "CVE-2026-97013",
-    "CVE-2026-97015",
-    "CVE-2026-125350"
+    "CVE-2026-97015"
   ],
   "url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Nov",
   "references": [

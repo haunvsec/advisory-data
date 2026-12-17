@@ -3,13 +3,17 @@
   "source": "redhat",
   "vendor": "redhat",
   "title": "Redhat Security Advisories - 2026-12-16",
-  "description": "Merged 22 redhat security advisories published on 2026-12-16. Original advisory IDs: RHSA-2026:116703, RHSA-2026:116701, RHSA-2026:116704, RHSA-2026:116654, RHSA-2026:116583, RHSA-2026:116552, RHSA-2026:116551, RHSA-2026:116558, RHSA-2026:116550, RHSA-2026:116535, RHSA-2026:116537, RHSA-2026:116534, RHSA-2026:116536, RHSA-2026:116509, RHSA-2026:116496, RHSA-2026:116485, RHSA-2026:116486, RHSA-2026:116481, RHSA-2026:116482, RHSA-2026:116469, RHSA-2026:116455, RHSA-2026:116463\n\nTitles:\n- Red Hat Security Advisory: sqlite security update\n- Red Hat Security Advisory: python-dns security update\n- Red Hat Security Advisory: postgresql18 security update\n- Red Hat Security Advisory: mod_security security, bug fix, and enhancement update\n- Red Hat Security Advisory: 389-ds-base security, bug fix, and enhancement update\n- Red Hat Security Advisory: fontforge security update\n- Red Hat Security Advisory: libreswan security update\n- Red Hat Security Advisory: openssh security update\n- Red Hat Security Advisory: xorg-x11-server security update\n- Red Hat Security Advisory: gstreamer1 security update\n- Red Hat Security Advisory: httpd:2.4 security update\n- Red Hat Security Advisory: cockpit-appstream security update\n- Red Hat Security Advisory: nodejs22 security update\n- Red Hat Security Advisory: mod_md security, bug fix, and enhancement update\n- Red Hat Security Advisory: webkitgtk4 security update\n- Red Hat Security Advisory: postgresql16 security update\n- Red Hat Security Advisory: kernel security, bug fix, and enhancement update\n- Red Hat Security Advisory: skopeo security update",
+  "description": "Merged 25 redhat security advisories published on 2026-12-16. Original advisory IDs: RHSA-2026:117267, RHSA-2026:117179, RHSA-2026:117143, RHSA-2026:116703, RHSA-2026:116701, RHSA-2026:116704, RHSA-2026:116654, RHSA-2026:116583, RHSA-2026:116552, RHSA-2026:116551, RHSA-2026:116558, RHSA-2026:116550, RHSA-2026:116535, RHSA-2026:116537, RHSA-2026:116534, RHSA-2026:116536, RHSA-2026:116509, RHSA-2026:116496, RHSA-2026:116485, RHSA-2026:116486, RHSA-2026:116481, RHSA-2026:116482, RHSA-2026:116469, RHSA-2026:116455, RHSA-2026:116463\n\nTitles:\n- Red Hat Security Advisory: mod_security security update\n- Red Hat Security Advisory: cockpit security update\n- Red Hat Security Advisory: libreswan security update\n- Red Hat Security Advisory: sqlite security update\n- Red Hat Security Advisory: python-dns security update\n- Red Hat Security Advisory: postgresql18 security update\n- Red Hat Security Advisory: mod_security security, bug fix, and enhancement update\n- Red Hat Security Advisory: 389-ds-base security, bug fix, and enhancement update\n- Red Hat Security Advisory: fontforge security update\n- Red Hat Security Advisory: openssh security update\n- Red Hat Security Advisory: xorg-x11-server security update\n- Red Hat Security Advisory: gstreamer1 security update\n- Red Hat Security Advisory: httpd:2.4 security update\n- Red Hat Security Advisory: cockpit-appstream security update\n- Red Hat Security Advisory: nodejs22 security update\n- Red Hat Security Advisory: mod_md security, bug fix, and enhancement update\n- Red Hat Security Advisory: webkitgtk4 security update\n- Red Hat Security Advisory: postgresql16 security update\n- Red Hat Security Advisory: kernel security, bug fix, and enhancement update\n- Red Hat Security Advisory: skopeo security update",
   "published_date": "2026-12-16",
-  "modified_date": "2026-12-16",
+  "modified_date": "2026-12-17",
   "severity": "critical",
   "cvss_score": null,
   "cvss_vector": null,
   "cwe_ids": [
+    "CWE-444",
+    "CWE-770",
+    "CWE-59",
+    "CWE-476",
     "CWE-787",
     "CWE-78",
     "CWE-606",
@@ -22,11 +26,9 @@
     "CWE-190",
     "CWE-94",
     "CWE-250",
-    "CWE-444",
     "CWE-415",
     "CWE-862",
     "CWE-124",
-    "CWE-476",
     "CWE-416",
     "CWE-22",
     "CWE-459",
@@ -53,6 +55,824 @@
   ],
   "impact_type": "",
   "affected_products": [
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security@2.9.6-2.el8_10.2?arch=s390x",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debuginfo@2.9.6-2.el8_10.2?arch=ppc64le",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debuginfo@2.9.6-2.el8_10.2?arch=x86_64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debuginfo@2.9.6-2.el8_10.2?arch=aarch64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc@2.9.6-2.el8_10.2?arch=aarch64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security@2.9.6-2.el8_10.2?arch=src",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc@2.9.6-2.el8_10.2?arch=x86_64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security@2.9.6-2.el8_10.2?arch=aarch64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debugsource@2.9.6-2.el8_10.2?arch=ppc64le",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc-debuginfo@2.9.6-2.el8_10.2?arch=x86_64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc-debuginfo@2.9.6-2.el8_10.2?arch=s390x",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security@2.9.6-2.el8_10.2?arch=ppc64le",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc@2.9.6-2.el8_10.2?arch=ppc64le",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debugsource@2.9.6-2.el8_10.2?arch=aarch64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security@2.9.6-2.el8_10.2?arch=x86_64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debugsource@2.9.6-2.el8_10.2?arch=s390x",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc-debuginfo@2.9.6-2.el8_10.2?arch=aarch64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc-debuginfo@2.9.6-2.el8_10.2?arch=ppc64le",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debugsource@2.9.6-2.el8_10.2?arch=x86_64",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-mlogc@2.9.6-2.el8_10.2?arch=s390x",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/mod_security-debuginfo@2.9.6-2.el8_10.2?arch=s390x",
+      "cves": [
+        "CVE-2026-104269"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-bridge@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-system@311.4-1.el9_4?arch=noarch",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-ws@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-doc@311.4-1.el9_4?arch=noarch",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-pcp@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit@311.4-1.el9_4?arch=src",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-pcp@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-packagekit@311.4-1.el9_4?arch=noarch",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-bridge@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-storaged@311.4-1.el9_4?arch=noarch",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-pcp@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-bridge@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-ws@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-bridge@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-ws@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-pcp@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debugsource@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=s390x",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-ws@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=ppc64le",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/o:redhat:rhel_e4s:9.4::baseos",
+      "purl": "pkg:rpm/redhat/cockpit@311.4-1.el9_4?arch=aarch64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:rhel_e4s:9.4::appstream",
+      "purl": "pkg:rpm/redhat/cockpit-debuginfo@311.4-1.el9_4?arch=x86_64",
+      "cves": [
+        "CVE-2026-91150",
+        "CVE-2026-91151"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debugsource@4.12-2.el8_10.8?arch=aarch64",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debuginfo@4.12-2.el8_10.8?arch=ppc64le",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan@4.12-2.el8_10.8?arch=x86_64",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debugsource@4.12-2.el8_10.8?arch=ppc64le",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan@4.12-2.el8_10.8?arch=aarch64",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan@4.12-2.el8_10.8?arch=ppc64le",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debugsource@4.12-2.el8_10.8?arch=s390x",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan@4.12-2.el8_10.8?arch=s390x",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debuginfo@4.12-2.el8_10.8?arch=x86_64",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debugsource@4.12-2.el8_10.8?arch=x86_64",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debuginfo@4.12-2.el8_10.8?arch=aarch64",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan@4.12-2.el8_10.8?arch=src",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/libreswan-debuginfo@4.12-2.el8_10.8?arch=s390x",
+      "cves": [
+        "CVE-2026-110339"
+      ]
+    },
     {
       "vendor": "redhat",
       "product": "Red Hat Enterprise Linux",
@@ -29426,6 +30246,7 @@
     "CVE-2026-109096",
     "CVE-2026-109903",
     "CVE-2026-109904",
+    "CVE-2026-110339",
     "CVE-2026-112599",
     "CVE-2026-112615",
     "CVE-2026-112623",
@@ -29533,12 +30354,17 @@
     "CVE-2026-86986",
     "CVE-2026-89654",
     "CVE-2026-90369",
+    "CVE-2026-91150",
+    "CVE-2026-91151",
     "CVE-2026-94453",
     "CVE-2026-99304",
     "CVE-2026-99590"
   ],
-  "url": "https://access.redhat.com/errata/RHSA-2026:116703",
+  "url": "https://access.redhat.com/errata/RHSA-2026:117267",
   "references": [
+    "https://access.redhat.com/errata/RHSA-2026:117267",
+    "https://access.redhat.com/errata/RHSA-2026:117179",
+    "https://access.redhat.com/errata/RHSA-2026:117143",
     "https://access.redhat.com/errata/RHSA-2026:116703",
     "https://access.redhat.com/errata/RHSA-2026:116701",
     "https://access.redhat.com/errata/RHSA-2026:116704",
