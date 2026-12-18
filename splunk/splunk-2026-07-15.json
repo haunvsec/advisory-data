@@ -3,7 +3,7 @@
   "source": "splunk",
   "vendor": "splunk",
   "title": "Splunk Security Advisories - 2026-07-15",
-  "description": "Merged 4 splunk security advisories published on 2026-07-15. Original advisory IDs: SVD-2026-0706, SVD-2026-0705, SVD-2026-0704, SVD-2026-0703\n\nTitles:\n- Third-Party Package Updates in Splunk Universal Forwarder - July 2026\n- Third-Party Package Updates in Splunk Enterprise - July 2026\n- Sensitive Information Disclosure through the storage/passwords REST Endpoint in Splunk Enterprise\n- Path Traversal through 'explicit_appname' in the App Install REST Endpoint in Splunk Enterprise",
+  "description": "Merged 5 splunk security advisories published on 2026-07-15. Original advisory IDs: SVD-2026-0706, SVD-2026-0705, SVD-2026-0704, SVD-2026-0703, SVD-2026-0702\n\nTitles:\n- Third-Party Package Updates in Splunk Universal Forwarder - July 2026\n- Third-Party Package Updates in Splunk Enterprise - July 2026\n- Sensitive Information Disclosure through the storage/passwords REST Endpoint in Splunk Enterprise\n- Path Traversal through 'explicit_appname' in the App Install REST Endpoint in Splunk Enterprise\n- SPL Command Safeguards Bypass through Cross-Site Request Forgery (CSRF) in Deployment Server in Splunk Enterprise",
   "published_date": "2026-07-15",
   "modified_date": "2026-07-15",
   "severity": null,
@@ -61,7 +61,8 @@
         "CVE-2026-8201",
         "CVE-2026-8202",
         "CVE-2026-20298",
-        "CVE-2026-20297"
+        "CVE-2026-20297",
+        "CVE-2026-20296"
       ]
     }
   ],
@@ -85,12 +86,18 @@
       "type": "Vendor Fix",
       "description": "Upgrade Splunk Enterprise to versions 10.4.1, 10.2.5, 10.0.8, 9.4.13, and 9.3.14, or higher.\nSplunk is actively monitoring and patching Splunk Cloud Platform instances.\nProduct Status\nProduct\nBase Version\nComponent\nAffected Version\nFix Version\nSplunk Enterprise\n10.4\nREST API\n10.4.0 to 10.4.0\n10.4.1\nSplunk Enterprise\n10.2\nREST API\n10.2.0 to 10.2.4\n10.2.5\nSplunk Enterprise\n10.0\nREST API\n10.0.0 to 10.0.7\n10.0.8\nSplunk Enterprise\n9.4\nREST API\n9.4.0 to 9.4.12\n9.4.13\nSplunk Enterprise\n9.3\nREST API\n9.3",
       "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade Splunk Enterprise to versions 10.4.1, 10.2.5, 10.0.8, and 9.4.13, or higher.\nSplunk is actively monitoring and patching Splunk Cloud Platform instances.\nProduct Status\nProduct\nBase Version\nComponent\nAffected Version\nFix Version\nSplunk Enterprise\n10.4\nSplunk Web\n10.4.0 to 10.4.0\n10.4.1\nSplunk Enterprise\n10.2\nSplunk Web\n10.2.0 to 10.2.4\n10.2.5\nSplunk Enterprise\n10.0\nSplunk Web\n10.0.0 to 10.0.7\n10.0.8\nSplunk Enterprise\n9.4\nSplunk Web\n9.4.0 to 9.4.12\n9.4.13\nSplunk Cloud Platform\n10.5.2605\nSp",
+      "url": ""
     }
   ],
   "cves": [
     "CVE-2025-30204",
     "CVE-2025-47913",
     "CVE-2025-61726",
+    "CVE-2026-20296",
     "CVE-2026-20297",
     "CVE-2026-20298",
     "CVE-2026-24051",
@@ -126,6 +133,7 @@
     "https://advisory.splunk.com/advisories/SVD-2026-0706",
     "https://advisory.splunk.com/advisories/SVD-2026-0705",
     "https://advisory.splunk.com/advisories/SVD-2026-0704",
-    "https://advisory.splunk.com/advisories/SVD-2026-0703"
+    "https://advisory.splunk.com/advisories/SVD-2026-0703",
+    "https://advisory.splunk.com/advisories/SVD-2026-0702"
   ]
 }

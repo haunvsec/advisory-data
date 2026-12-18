@@ -3,7 +3,7 @@
   "source": "splunk",
   "vendor": "splunk",
   "title": "Splunk Security Advisories - 2026-06-17",
-  "description": "Merged 2 splunk security advisories published on 2026-06-17. Original advisory IDs: SVD-2026-0613, splunk-2026-06-17\n\nTitles:\n- Insecure Default Domain Allowlist in Splunk AI Toolkit\n- Splunk Security Advisories - 2026-06-17",
+  "description": "Merged 2 splunk security advisories published on 2026-06-17. Original advisory IDs: SVD-2026-0614, SVD-2026-0613\n\nTitles:\n- OS Command Injection in the btool Configuration Helper in Splunk AI Toolkit\n- Insecure Default Domain Allowlist in Splunk AI Toolkit",
   "published_date": "2026-06-17",
   "modified_date": "2026-06-17",
   "severity": null,
@@ -20,20 +20,20 @@
       "cpe": "",
       "purl": "",
       "cves": [
-        "CVE-2026-20265",
-        "CVE-2026-20266"
+        "CVE-2026-20266",
+        "CVE-2026-20265"
       ]
     }
   ],
   "remediations": [
     {
       "type": "Vendor Fix",
-      "description": "Upgrade Splunk AI Toolkit to version 5.7.4 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk AI Toolkit\n5.7\nBelow 5.7.4\n5.7.4\nMitigations and Workarounds\nIn the\nlocal/mlspl.conf\nconfiguration file, under the\n[ai:AllowedDomains]\nstanza, give the\nallowed_domains\nsetting an explicit list of approved domains. Confirm that\nenforce_domain_validation\nhas a value of\ntrue\nin the same stanza. When\nenforce_domain_validation\nis\nfalse\n, Splunk AI Tooklit ignores the domain li",
+      "description": "Upgrade Splunk AI Toolkit to version 5.7.4 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk AI Toolkit\n5.7\nBelow 5.7.4\n5.7.4\nMitigations and Workarounds\nUninstall the Splunk AI Toolkit. See\nManage app and add-on objects\nin the Splunk documentation.\nDetections\nNone",
       "url": ""
     },
     {
       "type": "Vendor Fix",
-      "description": "Upgrade Splunk AI Toolkit to version 5.7.4 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk AI Toolkit\n5.7\nBelow 5.7.4\n5.7.4\nMitigations and Workarounds\nUninstall the Splunk AI Toolkit. See\nManage app and add-on objects\nin the Splunk documentation.\nDetections\nNone",
+      "description": "Upgrade Splunk AI Toolkit to version 5.7.4 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk AI Toolkit\n5.7\nBelow 5.7.4\n5.7.4\nMitigations and Workarounds\nIn the\nlocal/mlspl.conf\nconfiguration file, under the\n[ai:AllowedDomains]\nstanza, give the\nallowed_domains\nsetting an explicit list of approved domains. Confirm that\nenforce_domain_validation\nhas a value of\ntrue\nin the same stanza. When\nenforce_domain_validation\nis\nfalse\n, Splunk AI Tooklit ignores the domain li",
       "url": ""
     }
   ],
@@ -41,9 +41,9 @@
     "CVE-2026-20265",
     "CVE-2026-20266"
   ],
-  "url": "https://advisory.splunk.com/advisories/SVD-2026-0613",
+  "url": "https://advisory.splunk.com/advisories/SVD-2026-0614",
   "references": [
-    "https://advisory.splunk.com/advisories/SVD-2026-0613",
-    "https://advisory.splunk.com/advisories/SVD-2026-0614"
+    "https://advisory.splunk.com/advisories/SVD-2026-0614",
+    "https://advisory.splunk.com/advisories/SVD-2026-0613"
   ]
 }

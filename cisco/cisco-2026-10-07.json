@@ -3,12 +3,12 @@
   "source": "cisco",
   "vendor": "cisco",
   "title": "Cisco Security Advisories - 2026-10-07",
-  "description": "Merged 2 cisco security advisories published on 2026-10-07. Original advisory IDs: cisco-sa-finesse-ssrf-mmSuyugS, cisco-sa-hardening-meraki-os-drbEX9GH\n\nTitles:\n- Cisco Finesse Server-Side Request Forgery Vulnerability\n- Cisco Meraki Security Hardening Release: October 2026",
+  "description": "Merged 10 cisco security advisories published on 2026-10-07. Original advisory IDs: cisco-sa-finesse-ssrf-mmSuyugS, cisco-sa-hardening-meraki-os-drbEX9GH, cisco-sa-napi-rce-r2shwu2j, cisco-sa-nxos-mppe-dhKZAFgb, cisco-sa-aci-epgcbp-SfDU7NLf, cisco-sa-ngoam-rce-LWKQ4BU, cisco-sa-hardening-apic-UOXWtfh, cisco-sa-nxos-nscpdos-SnderkC7, cisco-sa-ssm-access-nttb2dhE, cisco-sa-hardening-nxosw1-cWzSbtR\n\nTitles:\n- Cisco Finesse Server-Side Request Forgery Vulnerability\n- Cisco Meraki Security Hardening Release: October 2026\n- Cisco NX-OS Software NX-API Remote Code Execution Vulnerability\n- Cisco NX-OS Software Python Sandbox Escape Vulnerability\n- Cisco Nexus 9000 Series Fabric Switches in ACI Mode Endpoint Group Contract Bypass Vulnerability\n- Cisco Nexus 3000 and 9000 Series Switches NGOAM Remote Code Execution Vulnerabilities\n- Cisco Application Policy Infrastructure Controller Security Hardening Release: October 2026\n- Cisco NX-OS Software Control Plane Denial of Service Vulnerability\n- Cisco License (Smart Software Manager) On-Prem Vulnerabilities\n- Cisco NX-OS Software Security Hardening Release: October 2026",
   "published_date": "2026-10-07",
   "modified_date": "2026-12-03",
   "severity": "critical",
-  "cvss_score": 9.6,
-  "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "cvss_score": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cwe_ids": [],
   "impact_type": "",
   "affected_products": [
@@ -78,22 +78,117 @@
       "cves": [
         "CVE-2026-76464"
       ]
+    },
+    {
+      "vendor": "cisco",
+      "product": "Cisco NX-OS",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-76471",
+        "CVE-2026-20032",
+        "CVE-2026-20038",
+        "CVE-2026-76485",
+        "CVE-2026-76486",
+        "CVE-2026-76501",
+        "CVE-2026-20173",
+        "CVE-2026-76453",
+        "CVE-2026-76455",
+        "CVE-2026-76456",
+        "CVE-2026-76457",
+        "CVE-2026-76458",
+        "CVE-2026-76459"
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "product": "Cisco UCS",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-76471",
+        "CVE-2026-76453",
+        "CVE-2026-76455",
+        "CVE-2026-76456",
+        "CVE-2026-76457",
+        "CVE-2026-76458",
+        "CVE-2026-76459"
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "product": "Cisco Application Policy Infrastructure Controller",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-76499",
+        "CVE-2026-76498",
+        "CVE-2026-76500"
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "product": "Cisco License On-Prem",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-20328",
+        "CVE-2026-76437",
+        "CVE-2026-76452",
+        "CVE-2026-76454"
+      ]
     }
   ],
   "remediations": [],
   "cves": [
+    "CVE-2026-20032",
+    "CVE-2026-20038",
+    "CVE-2026-20173",
+    "CVE-2026-20328",
     "CVE-2026-20362",
+    "CVE-2026-76437",
+    "CVE-2026-76452",
+    "CVE-2026-76453",
+    "CVE-2026-76454",
+    "CVE-2026-76455",
+    "CVE-2026-76456",
+    "CVE-2026-76457",
+    "CVE-2026-76458",
+    "CVE-2026-76459",
     "CVE-2026-76463",
     "CVE-2026-76464",
     "CVE-2026-76467",
     "CVE-2026-76468",
     "CVE-2026-76469",
     "CVE-2026-76470",
-    "CVE-2026-76472"
+    "CVE-2026-76471",
+    "CVE-2026-76472",
+    "CVE-2026-76485",
+    "CVE-2026-76486",
+    "CVE-2026-76498",
+    "CVE-2026-76499",
+    "CVE-2026-76500",
+    "CVE-2026-76501"
   ],
   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
   "references": [
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
-    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH"
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-napi-rce-r2shwu2j",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-mppe-dhKZAFgb",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-aci-epgcbp-SfDU7NLf",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ngoam-rce-LWKQ4BU",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-apic-UOXWtfh",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-nscpdos-SnderkC7",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ssm-access-nttb2dhE",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-nxosw1-cWzSbtR"
   ]
 }
