@@ -1,0 +1,100 @@
+{
+  "id": "kubernetes-2026-12-19",
+  "source": "kubernetes",
+  "vendor": "kubernetes",
+  "title": "Kubernetes Security Advisories - 2026-12-19",
+  "description": "Merged 4 kubernetes security advisories published on 2026-12-19. Original advisory IDs: CVE-2026-153061, CVE-2026-153060, CVE-2026-153059, CVE-2026-150035\n\nTitles:\n- cluster-api-provider-azure: AzureClusterIdentity userAssignedIdentityCredentialsPath allows authenticating as another managed identity\n- cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace\n- cluster-api-provider-azure: AzureClusterIdentity spec.certPath allows reading arbitrary files from the CAPZ controller pod\n- cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers",
+  "published_date": "2026-12-19",
+  "modified_date": "2026-12-19",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "kubernetes",
+      "product": "`cluster-api-provider-azure` **1.19.0** - **1.26.2**",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-153061"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "`cluster-api-provider-azure` **1.27.0** - **1.27.1**",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-153061",
+        "CVE-2026-153060",
+        "CVE-2026-153059",
+        "CVE-2026-150035"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "`cluster-api-provider-azure` **1.28.0** - **1.28.1**",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-153061",
+        "CVE-2026-153060",
+        "CVE-2026-153059",
+        "CVE-2026-150035"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "`cluster-api-provider-azure` < **1.26.3**",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-153060",
+        "CVE-2026-150035"
+      ]
+    },
+    {
+      "vendor": "kubernetes",
+      "product": "`cluster-api-provider-azure` **1.18.0** - **1.26.2**",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-153059"
+      ]
+    }
+  ],
+  "remediations": [],
+  "cves": [
+    "CVE-2026-150035",
+    "CVE-2026-153059",
+    "CVE-2026-153060",
+    "CVE-2026-153061"
+  ],
+  "url": "https://www.cve.org/cverecord?id=CVE-2026-153061",
+  "references": [
+    "https://www.cve.org/cverecord?id=CVE-2026-153061",
+    "https://github.com/kubernetes/kubernetes/issues/145137",
+    "https://groups.google.com/g/kubernetes-announce/search?q=CVE-2026-153061",
+    "https://www.cve.org/cverecord?id=CVE-2026-153060",
+    "https://github.com/kubernetes/kubernetes/issues/145136",
+    "https://groups.google.com/g/kubernetes-announce/search?q=CVE-2026-153060",
+    "https://www.cve.org/cverecord?id=CVE-2026-153059",
+    "https://github.com/kubernetes/kubernetes/issues/145135",
+    "https://groups.google.com/g/kubernetes-announce/search?q=CVE-2026-153059",
+    "https://www.cve.org/cverecord?id=CVE-2026-150035",
+    "https://github.com/kubernetes/kubernetes/issues/145134",
+    "https://groups.google.com/g/kubernetes-announce/search?q=CVE-2026-150035"
+  ]
+}
