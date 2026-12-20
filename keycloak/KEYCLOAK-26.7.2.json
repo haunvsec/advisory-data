@@ -1,0 +1,60 @@
+{
+  "id": "KEYCLOAK-26.7.2",
+  "source": "keycloak",
+  "vendor": "keycloak",
+  "title": "Keycloak 26.7.2 released",
+  "description": "Security fixes included in this Keycloak release:\n- #49570 CVE-2026-45292 OpenTelemetry Java SDK has Unbounded Memory Allocation in W3C Baggage Propagation dependencies\n- #50616 [CVE-2026-14613] Keycloak 26.6.3 Fine-Grained Admin Permissions Bypass via Role Groups Endpoint admin/fine-grained-permissions\n- #50955 [CVE-2026-59888 and CVE-2026-59889] Upgrade jackson-databind to 2.21.5 to fix\n- #50966 [CVE-2026-15945] Group hierarchy search discloses hidden parent groups under FGAP v2 admin/fine-grained-permissions\n- #51145 [CVE-2026-17048] Keycloak Admin REST API Leaks Vault-Resolved Rotated Client Secrets oidc\n- #51832 CVE-2026-15571 Predictable account-linking hash enables account takeover via malicious oidc client\n- #51833 CVE-2026-18963 Unauthenticated account takeover via reset-credentials flow bypass",
+  "published_date": "2026-08-19",
+  "modified_date": "2026-08-19",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "keycloak",
+      "product": "Keycloak",
+      "version_range": "",
+      "fixed_version": "26.7.2",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-45292",
+        "CVE-2026-14613",
+        "CVE-2026-59888",
+        "CVE-2026-15945",
+        "CVE-2026-17048",
+        "CVE-2026-15571",
+        "CVE-2026-18963"
+      ]
+    }
+  ],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade to Keycloak 26.7.2.",
+      "url": "https://www.keycloak.org/downloads.html"
+    }
+  ],
+  "cves": [
+    "CVE-2026-45292",
+    "CVE-2026-14613",
+    "CVE-2026-59888",
+    "CVE-2026-15945",
+    "CVE-2026-17048",
+    "CVE-2026-15571",
+    "CVE-2026-18963"
+  ],
+  "url": "https://www.keycloak.org/2026/08/keycloak-2672-released",
+  "references": [
+    "https://www.keycloak.org/2026/08/keycloak-2672-released",
+    "https://github.com/keycloak/keycloak/issues/49570",
+    "https://github.com/keycloak/keycloak/issues/50616",
+    "https://github.com/keycloak/keycloak/issues/50955",
+    "https://github.com/keycloak/keycloak/issues/50966",
+    "https://github.com/keycloak/keycloak/issues/51145",
+    "https://github.com/keycloak/keycloak/issues/51832",
+    "https://github.com/keycloak/keycloak/issues/51833"
+  ]
+}

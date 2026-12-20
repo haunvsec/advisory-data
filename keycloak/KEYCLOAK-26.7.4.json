@@ -1,0 +1,57 @@
+{
+  "id": "KEYCLOAK-26.7.4",
+  "source": "keycloak",
+  "vendor": "keycloak",
+  "title": "Keycloak 26.7.4 released",
+  "description": "Security fixes included in this Keycloak release:\n- #52834 [CVE-2026-90997] Default MySQL/MariaDB row counts make stateless replay gates accept reused artifacts\n- #52835 [CVE-2026-79651] Keycloak Unauthenticated Denial of Service via Unbounded Locale Caching\n- #52836 [CVE-2026-74909] Incomplete fix: percent-encoded semicolon bypasses matrix parameter stripping in PathMatcher\n- #52837 [CVE-2026-19607] Username Takeover Leading to Account Lockout\n- #52838 [CVE-2026-17526] Privilege escalation: the \"impersonation\" role can impersonate a realm administrator\n- #52839 [CVE-2026-18212] SAML Redirect DEFLATE helpers leak native zlib state",
+  "published_date": "2026-09-16",
+  "modified_date": "2026-09-16",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "keycloak",
+      "product": "Keycloak",
+      "version_range": "",
+      "fixed_version": "26.7.4",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-90997",
+        "CVE-2026-79651",
+        "CVE-2026-74909",
+        "CVE-2026-19607",
+        "CVE-2026-17526",
+        "CVE-2026-18212"
+      ]
+    }
+  ],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade to Keycloak 26.7.4.",
+      "url": "https://www.keycloak.org/downloads.html"
+    }
+  ],
+  "cves": [
+    "CVE-2026-90997",
+    "CVE-2026-79651",
+    "CVE-2026-74909",
+    "CVE-2026-19607",
+    "CVE-2026-17526",
+    "CVE-2026-18212"
+  ],
+  "url": "https://www.keycloak.org/2026/09/keycloak-2674-released",
+  "references": [
+    "https://www.keycloak.org/2026/09/keycloak-2674-released",
+    "https://github.com/keycloak/keycloak/issues/52834",
+    "https://github.com/keycloak/keycloak/issues/52835",
+    "https://github.com/keycloak/keycloak/issues/52836",
+    "https://github.com/keycloak/keycloak/issues/52837",
+    "https://github.com/keycloak/keycloak/issues/52838",
+    "https://github.com/keycloak/keycloak/issues/52839"
+  ]
+}

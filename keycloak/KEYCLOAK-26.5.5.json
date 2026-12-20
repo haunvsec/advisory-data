@@ -1,0 +1,51 @@
+{
+  "id": "KEYCLOAK-26.5.5",
+  "source": "keycloak",
+  "vendor": "keycloak",
+  "title": "Keycloak 26.5.5 released",
+  "description": "Security fixes included in this Keycloak release:\n- #46909 CVE-2026-3047 SAML broker: Authentication bypass due to disabled SAML client completing IdP-initiated login\n- #46910 CVE-2026-3009 Improper Enforcement of Disabled Identity Provider in IdentityBrokerService\n- #46911 CVE-2026-2603 Disabled SAML IdP still allows IdP-initiated broker login\n- #46912 CVE-2026-2092 saml broker encrypted assertion injection",
+  "published_date": "2026-03-05",
+  "modified_date": "2026-03-05",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "keycloak",
+      "product": "Keycloak",
+      "version_range": "",
+      "fixed_version": "26.5.5",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-3047",
+        "CVE-2026-3009",
+        "CVE-2026-2603",
+        "CVE-2026-2092"
+      ]
+    }
+  ],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade to Keycloak 26.5.5.",
+      "url": "https://www.keycloak.org/downloads.html"
+    }
+  ],
+  "cves": [
+    "CVE-2026-3047",
+    "CVE-2026-3009",
+    "CVE-2026-2603",
+    "CVE-2026-2092"
+  ],
+  "url": "https://www.keycloak.org/2026/03/keycloak-2655-released",
+  "references": [
+    "https://www.keycloak.org/2026/03/keycloak-2655-released",
+    "https://github.com/keycloak/keycloak/issues/46909",
+    "https://github.com/keycloak/keycloak/issues/46910",
+    "https://github.com/keycloak/keycloak/issues/46911",
+    "https://github.com/keycloak/keycloak/issues/46912"
+  ]
+}

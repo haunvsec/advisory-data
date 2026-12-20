@@ -1,0 +1,87 @@
+{
+  "id": "KEYCLOAK-26.6.3",
+  "source": "keycloak",
+  "vendor": "keycloak",
+  "title": "Keycloak 26.6.3 released",
+  "description": "Security fixes included in this Keycloak release:\n- #47707 CVE-2026-4800 lodash vulnerable to Code Injection via `_.template` imports key names account/ui\n- #47935 [CVE-2026-4874] Server-Side Request Forgery via OIDC token endpoint manipulation oidc\n- #48036 [CVE-2026-37977] CORS Access-Control-Allow-Origin reflected from unverified JWT azp claim on UMA token endpoint authorization-services\n- #48709 [CVE-2026-7500] Improper Access Control on Keycloak Server when the account Account API feature is disabled account/api\n- #48805 CVE-2026-42581 Netty HTTP/1.0 TE+CL Coexistence Bypasses Smuggling Sanitization\n- #49118 [CVE-2026-8922] OIDC token introspection ignores realm-level notBefore when client-level notBefore is set oidc\n- #49133 [CVE-2026-8830] Missing server-side WebAuthn validations during credential registration authentication/webauthn\n- #49174 [CVE-2026-9088] Group Members Endpoint Bypasses User Profile Permissions admin/fine-grained-permissions\n- #49175 [CVE-2026-9087] Cross-Session Email Verification Proof Not Bound to Upstream Identity in First-Broker-Login identity-brokering\n- #49426 [CVE-2026-9802] Server restart resets startupTime, allowing reuse of rotated refresh tokens when revokeRefreshToken=true oidc\n- #49428 [CVE-2026-9794] SAML ECP faultstring discloses client existence and configuration state saml\n- #49431 [CVE-2026-9791] Organization data exposed in tokens and account API when Organizations feature is disabled at realm level organizations\n- #49433 [CVE-2026-9803] ClientRegistrationAuth DoS via malformed Authorization header (CVE-2026-0707 incomplete fix) admin/api\n- #49434 [CVE-2026-9801] DoS in LDAP federation via malformed PasswordPolicyControl ldap\n- #49435 [CVE-2026-9704] Privilege escalation via silent subject_token removal in token exchange oidc\n- #49436 [CVE-2026-9792] ROPC grant bypass in client policy enforcement oidc",
+  "published_date": "2026-06-04",
+  "modified_date": "2026-06-04",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "keycloak",
+      "product": "Keycloak",
+      "version_range": "",
+      "fixed_version": "26.6.3",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-4800",
+        "CVE-2026-4874",
+        "CVE-2026-37977",
+        "CVE-2026-7500",
+        "CVE-2026-42581",
+        "CVE-2026-8922",
+        "CVE-2026-8830",
+        "CVE-2026-9088",
+        "CVE-2026-9087",
+        "CVE-2026-9802",
+        "CVE-2026-9794",
+        "CVE-2026-9791",
+        "CVE-2026-9803",
+        "CVE-2026-9801",
+        "CVE-2026-9704",
+        "CVE-2026-9792"
+      ]
+    }
+  ],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade to Keycloak 26.6.3.",
+      "url": "https://www.keycloak.org/downloads.html"
+    }
+  ],
+  "cves": [
+    "CVE-2026-4800",
+    "CVE-2026-4874",
+    "CVE-2026-37977",
+    "CVE-2026-7500",
+    "CVE-2026-42581",
+    "CVE-2026-8922",
+    "CVE-2026-8830",
+    "CVE-2026-9088",
+    "CVE-2026-9087",
+    "CVE-2026-9802",
+    "CVE-2026-9794",
+    "CVE-2026-9791",
+    "CVE-2026-9803",
+    "CVE-2026-9801",
+    "CVE-2026-9704",
+    "CVE-2026-9792"
+  ],
+  "url": "https://www.keycloak.org/2026/06/keycloak-2663-released",
+  "references": [
+    "https://www.keycloak.org/2026/06/keycloak-2663-released",
+    "https://github.com/keycloak/keycloak/issues/47707",
+    "https://github.com/keycloak/keycloak/issues/47935",
+    "https://github.com/keycloak/keycloak/issues/48036",
+    "https://github.com/keycloak/keycloak/issues/48709",
+    "https://github.com/keycloak/keycloak/issues/48805",
+    "https://github.com/keycloak/keycloak/issues/49118",
+    "https://github.com/keycloak/keycloak/issues/49133",
+    "https://github.com/keycloak/keycloak/issues/49174",
+    "https://github.com/keycloak/keycloak/issues/49175",
+    "https://github.com/keycloak/keycloak/issues/49426",
+    "https://github.com/keycloak/keycloak/issues/49428",
+    "https://github.com/keycloak/keycloak/issues/49431",
+    "https://github.com/keycloak/keycloak/issues/49433",
+    "https://github.com/keycloak/keycloak/issues/49434",
+    "https://github.com/keycloak/keycloak/issues/49435",
+    "https://github.com/keycloak/keycloak/issues/49436"
+  ]
+}
