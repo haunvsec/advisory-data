@@ -3,7 +3,7 @@
   "source": "splunk",
   "vendor": "splunk",
   "title": "Splunk Security Advisories - 2026-10-21",
-  "description": "Merged 4 splunk security advisories published on 2026-10-21. Original advisory IDs: SVD-2026-1012, SVD-2026-1010, SVD-2026-1009, SVD-2026-1008\n\nTitles:\n- Third-Party Package Updates in Splunk SOAR - October 2026\n- Security Vulnerabilities in Splunk SOAR - October 2026\n- Third-Party Package Updates in Splunk Enterprise - October 2026\n- Security Hardening in Splunk Enterprise - October 2026",
+  "description": "Merged 6 splunk security advisories published on 2026-10-21. Original advisory IDs: SVD-2026-1012, SVD-2026-1011, SVD-2026-1010, SVD-2026-1009, SVD-2026-1008, SVD-2026-1007\n\nTitles:\n- Third-Party Package Updates in Splunk SOAR - October 2026\n- Security Hardening in Splunk SOAR - October 2026\n- Security Vulnerabilities in Splunk SOAR - October 2026\n- Third-Party Package Updates in Splunk Enterprise - October 2026\n- Security Hardening in Splunk Enterprise - October 2026\n- Security Vulnerabilities in Splunk Enterprise - October 2026",
   "published_date": "2026-10-21",
   "modified_date": "2026-10-21",
   "severity": null,
@@ -69,6 +69,14 @@
         "CVE-2026-6638",
         "CVE-2026-69248",
         "CVE-2026-69249",
+        "CVE-2026-76407",
+        "CVE-2026-76408",
+        "CVE-2026-76526",
+        "CVE-2026-76527",
+        "CVE-2026-76528",
+        "CVE-2026-76529",
+        "CVE-2026-76530",
+        "CVE-2026-76531",
         "CVE-2026-76303",
         "CVE-2026-76304",
         "CVE-2026-76305",
@@ -120,7 +128,19 @@
         "CVE-2026-76299",
         "CVE-2026-76300",
         "CVE-2026-76301",
-        "CVE-2026-76302"
+        "CVE-2026-76302",
+        "CVE-2026-76287",
+        "CVE-2026-76288",
+        "CVE-2026-76289",
+        "CVE-2026-76290",
+        "CVE-2026-76291",
+        "CVE-2026-76292",
+        "CVE-2026-76293",
+        "CVE-2026-76294",
+        "CVE-2026-76295",
+        "CVE-2026-76296",
+        "CVE-2026-76297",
+        "CVE-2026-76298"
       ]
     }
   ],
@@ -128,6 +148,11 @@
     {
       "type": "Vendor Fix",
       "description": "Upgrade Splunk SOAR to version 8.7.0 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk SOAR\n8.7\nBelow 8.7.0\n8.7.0",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade Splunk SOAR to version 8.7.0 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk SOAR\n8.7\nBelow 8.7.0\n8.7.0\nDetails\nEach CVE groups findings in one CWE category. Its score is the highest CVSS score among those findings.\nCVE ID\nHighest CVSS Score\nVulnerability Class (Highest-Level CWE)\nDescription\nCVE-2026-76407\n9.3\nCWE-284\nImproper Access Control\nCVE-2026-76408\n8.8\nCWE-664\nImproper Control of a Resource Through its Lifetime\nCVE-2026-76526\n8.8\nCWE-707\nImprop",
       "url": ""
     },
     {
@@ -143,6 +168,11 @@
     {
       "type": "Vendor Fix",
       "description": "Upgrade Splunk Enterprise to versions 10.4.4, 10.2.8, 10.0.11, and 9.4.16 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk Enterprise\n10.4\n10.4.0 to 10.4.3\n10.4.4\nSplunk Enterprise\n10.2\n10.2.0 to 10.2.7\n10.2.8\nSplunk Enterprise\n10.0\n10.0.0 to 10.0.10\n10.0.11\nSplunk Enterprise\n9.4\n9.4.0 to 9.4.15\n9.4.16\nDetails\nEach CVE groups findings in one CWE category. Its score is the highest CVSS score among those findings.\nCVE ID\nHighest CVSS Score\nVulnerability Class (Hig",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "s\nUpgrade Splunk Enterprise to versions 10.4.4, 10.2.8, 10.0.11, and 9.4.16 or higher.",
       "url": ""
     }
   ],
@@ -227,6 +257,18 @@
     "CVE-2026-69248",
     "CVE-2026-69249",
     "CVE-2026-75838",
+    "CVE-2026-76287",
+    "CVE-2026-76288",
+    "CVE-2026-76289",
+    "CVE-2026-76290",
+    "CVE-2026-76291",
+    "CVE-2026-76292",
+    "CVE-2026-76293",
+    "CVE-2026-76294",
+    "CVE-2026-76295",
+    "CVE-2026-76296",
+    "CVE-2026-76297",
+    "CVE-2026-76298",
     "CVE-2026-76299",
     "CVE-2026-76300",
     "CVE-2026-76301",
@@ -237,13 +279,23 @@
     "CVE-2026-76306",
     "CVE-2026-76307",
     "CVE-2026-76308",
-    "CVE-2026-76406"
+    "CVE-2026-76406",
+    "CVE-2026-76407",
+    "CVE-2026-76408",
+    "CVE-2026-76526",
+    "CVE-2026-76527",
+    "CVE-2026-76528",
+    "CVE-2026-76529",
+    "CVE-2026-76530",
+    "CVE-2026-76531"
   ],
   "url": "https://advisory.splunk.com/advisories/SVD-2026-1012",
   "references": [
     "https://advisory.splunk.com/advisories/SVD-2026-1012",
+    "https://advisory.splunk.com/advisories/SVD-2026-1011",
     "https://advisory.splunk.com/advisories/SVD-2026-1010",
     "https://advisory.splunk.com/advisories/SVD-2026-1009",
-    "https://advisory.splunk.com/advisories/SVD-2026-1008"
+    "https://advisory.splunk.com/advisories/SVD-2026-1008",
+    "https://advisory.splunk.com/advisories/SVD-2026-1007"
   ]
 }
