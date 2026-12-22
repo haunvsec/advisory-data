@@ -3,7 +3,7 @@
   "source": "splunk",
   "vendor": "splunk",
   "title": "Splunk Security Advisories - 2026-08-19",
-  "description": "Merged 6 splunk security advisories published on 2026-08-19. Original advisory IDs: SVD-2026-0808, SVD-2026-0806, SVD-2026-0805, SVD-2026-0804, SVD-2026-0802, SVD-2026-0801\n\nTitles:\n- Security Vulnerabilities in Splunk Apps and Add-ons - August 2026\n- Security Vulnerabilities in Splunk SOAR Connectors - August 2026\n- Third-Party Package Updates in Splunk SOAR - August 2026\n- Security Vulnerabilities in Splunk SOAR - August 2026\n- Third-Party Package Updates in Splunk Enterprise - August 2026\n- Security Vulnerabilities in Splunk Enterprise - August 2026",
+  "description": "Merged 8 splunk security advisories published on 2026-08-19. Original advisory IDs: SVD-2026-0808, SVD-2026-0807, SVD-2026-0806, SVD-2026-0805, SVD-2026-0804, SVD-2026-0803, SVD-2026-0802, SVD-2026-0801\n\nTitles:\n- Security Vulnerabilities in Splunk Apps and Add-ons - August 2026\n- Security Vulnerabilities in Splunk Enterprise Security - August 2026\n- Security Vulnerabilities in Splunk SOAR Connectors - August 2026\n- Third-Party Package Updates in Splunk SOAR - August 2026\n- Security Vulnerabilities in Splunk SOAR - August 2026\n- Third-Party Package Updates in Splunk Universal Forwarder - August 2026\n- Third-Party Package Updates in Splunk Enterprise - August 2026\n- Security Vulnerabilities in Splunk Enterprise - August 2026",
   "published_date": "2026-08-19",
   "modified_date": "2026-08-19",
   "severity": null,
@@ -37,6 +37,8 @@
         "CVE-2026-76403",
         "CVE-2026-76404",
         "CVE-2026-76405",
+        "CVE-2026-76387",
+        "CVE-2026-76388",
         "CVE-2024-35255",
         "CVE-2025-14017",
         "CVE-2025-14819",
@@ -259,12 +261,32 @@
         "CVE-2026-76369",
         "CVE-2026-76370"
       ]
+    },
+    {
+      "vendor": "splunk",
+      "product": "Splunk Universal Forwarder",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-28388",
+        "CVE-2026-28389",
+        "CVE-2026-28390",
+        "CVE-2026-31789",
+        "CVE-2026-31790"
+      ]
     }
   ],
   "remediations": [
     {
       "type": "Vendor Fix",
       "description": "s\nUpgrade each affected Splunk app or add-on to the applicable fixed version listed in Product Status.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nCisco Talos Intelligence for Enterprise Security Cloud\n1.0\nBelow 1.0.3\n1.0.3\nSplunk AI Toolkit\n6.0\nBelow 6.0.1\n6.0.1\nSplunk AI Toolkit\n5.7\nBelow 6.0.0\n6.0.0\nSplunk Connect for Kafka\n2.2\nBelow 2.2.7\n2.2.7\nSplunk MCP Server app\n1.2\nBelow 1.2.1\n1.2.1\nSplunk On-Call (VictorOps)\n1.0\nBelow 1.0.43\n1.0.43\nVulnerabilities\nCVE\nSummary\nCWE",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "s\nUpgrade Splunk Enterprise Security to 8.6.1 or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk Enterprise Security\n8.6\nBelow 8.6.1\n8.6.1\nVulnerabilities\nCVE\nSummary\nCWE",
       "url": ""
     },
     {
@@ -280,6 +302,11 @@
     {
       "type": "Vendor Fix",
       "description": "s\nUpgrade Splunk SOAR to 8.6.0 or higher.",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade Splunk Universal Forwarder to versions 10.4.2, 10.2.6, 10.0.9, 9.4.14, or higher.\nProduct Status\nProduct\nBase Version\nAffected Version\nFix Version\nSplunk Universal Forwarder\n10.4\n10.4.0 to 10.4.1\n10.4.2\nSplunk Universal Forwarder\n10.2\n10.2.0 to 10.2.5\n10.2.6\nSplunk Universal Forwarder\n10.0\n10.0.0 to 10.0.8\n10.0.9\nSplunk Universal Forwarder\n9.4\n9.4.0 to 9.4.13\n9.4.14",
       "url": ""
     },
     {
@@ -347,6 +374,9 @@
     "CVE-2026-27784",
     "CVE-2026-27959",
     "CVE-2026-28277",
+    "CVE-2026-28388",
+    "CVE-2026-28389",
+    "CVE-2026-28390",
     "CVE-2026-28684",
     "CVE-2026-28753",
     "CVE-2026-28755",
@@ -354,6 +384,8 @@
     "CVE-2026-29181",
     "CVE-2026-2950",
     "CVE-2026-30922",
+    "CVE-2026-31789",
+    "CVE-2026-31790",
     "CVE-2026-31898",
     "CVE-2026-31938",
     "CVE-2026-31958",
@@ -503,6 +535,8 @@
     "CVE-2026-76384",
     "CVE-2026-76385",
     "CVE-2026-76386",
+    "CVE-2026-76387",
+    "CVE-2026-76388",
     "CVE-2026-76389",
     "CVE-2026-76390",
     "CVE-2026-76391",
@@ -526,9 +560,11 @@
   "url": "https://advisory.splunk.com/advisories/SVD-2026-0808",
   "references": [
     "https://advisory.splunk.com/advisories/SVD-2026-0808",
+    "https://advisory.splunk.com/advisories/SVD-2026-0807",
     "https://advisory.splunk.com/advisories/SVD-2026-0806",
     "https://advisory.splunk.com/advisories/SVD-2026-0805",
     "https://advisory.splunk.com/advisories/SVD-2026-0804",
+    "https://advisory.splunk.com/advisories/SVD-2026-0803",
     "https://advisory.splunk.com/advisories/SVD-2026-0802",
     "https://advisory.splunk.com/advisories/SVD-2026-0801"
   ]
