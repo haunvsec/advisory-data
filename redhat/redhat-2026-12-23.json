@@ -1,0 +1,1511 @@
+{
+  "id": "redhat-2026-12-23",
+  "source": "redhat",
+  "vendor": "redhat",
+  "title": "Redhat Security Advisories - 2026-12-23",
+  "description": "Merged 3 redhat security advisories published on 2026-12-23. Original advisory IDs: RHSA-2026:121963, RHSA-2026:121970, RHSA-2026:121966\n\nTitles:\n- Red Hat Security Advisory: nodejs:26 security, bug fix, and enhancement update\n- Red Hat Security Advisory: nodejs:24 security update",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "severity": "high",
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [
+    "CWE-416",
+    "CWE-122"
+  ],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging@2021.06-6.module%2Bel9.9.0%2B24923%2Bac50c00f?arch=src&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-14.6-devel@14.6.202.34-1.26.15.1.2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=3&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-14.6-devel@14.6.202.34-1.26.15.1.2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=3&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-14.6-devel@14.6.202.34-1.26.15.1.2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=3&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging-bundler@2021.06-6.module%2Bel9.9.0%2B24923%2Bac50c00f?arch=noarch&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=src&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-nodemon@3.1.14-2.module%2Bel9.9.0%2B25283%2B460aabd3?arch=noarch&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging@2021.06-6.module%2Bel9.9.0%2B24923%2Bac50c00f?arch=noarch&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-docs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=noarch&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-nodemon@3.1.14-2.module%2Bel9.9.0%2B25283%2B460aabd3?arch=src&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-14.6-devel@14.6.202.34-1.26.15.1.2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=x86_64&epoch=3&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=ppc64le&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=aarch64&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@26.15.1-2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=s390x&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/npm@11.21.3-1.26.15.1.2.module%2Bel9.9.0%2B25661%2B8685f9e9?arch=noarch&epoch=1&rpmmod=nodejs:26:9090020261222130920:rhel9",
+      "cves": [
+        "CVE-2026-143945",
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=3&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=3&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/npm@11.21.3-1.24.24.0.2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=noarch&epoch=2&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging@2021.06-6.module%2Bel9.8.0%2B24708%2Be71d2e1d?arch=src&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-nodemon@3.1.14-6.module%2Bel9.9.0%2B25359%2Bc6c7b9ee?arch=noarch&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging@2021.06-6.module%2Bel9.8.0%2B24708%2Be71d2e1d?arch=noarch&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=3&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=src&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-docs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=noarch&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-nodemon@3.1.14-6.module%2Bel9.9.0%2B25359%2Bc6c7b9ee?arch=src&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=3&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=aarch64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=s390x&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=x86_64&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging-bundler@2021.06-6.module%2Bel9.8.0%2B24708%2Be71d2e1d?arch=noarch&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel9.9.0%2B25662%2B2251ac5f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:9090020261222133137:rhel9",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=3&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging@2021.06-6.module%2Bel8.10.0%2B24711%2Bb610b202?arch=src&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-docs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=noarch&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-nodemon@3.1.14-2.module%2Bel8.10.0%2B25293%2B7b33a103?arch=noarch&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/npm@11.21.3-1.24.24.0.2.module%2Bel8.10.0%2B25665%2B882c890f?arch=noarch&epoch=2&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-nodemon@3.1.14-2.module%2Bel8.10.0%2B25293%2B7b33a103?arch=src&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging-bundler@2021.06-6.module%2Bel8.10.0%2B24711%2Bb610b202?arch=noarch&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=3&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=3&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=ppc64le&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/v8-13.6-devel@13.6.233.17-1.24.24.0.2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=3&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-packaging@2021.06-6.module%2Bel8.10.0%2B24711%2Bb610b202?arch=noarch&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=src&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-devel@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-full-i18n@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=s390x&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-debugsource@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=aarch64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    },
+    {
+      "vendor": "redhat",
+      "product": "Red Hat Enterprise Linux",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "cpe:/a:redhat:enterprise_linux:8::appstream",
+      "purl": "pkg:rpm/redhat/nodejs-libs-debuginfo@24.24.0-2.module%2Bel8.10.0%2B25665%2B882c890f?arch=x86_64&epoch=1&rpmmod=nodejs:24:8100020261222135022:6d880403",
+      "cves": [
+        "CVE-2026-154739",
+        "CVE-2026-154740"
+      ]
+    }
+  ],
+  "remediations": [],
+  "cves": [
+    "CVE-2026-143945",
+    "CVE-2026-154739",
+    "CVE-2026-154740"
+  ],
+  "url": "https://access.redhat.com/errata/RHSA-2026:121963",
+  "references": [
+    "https://access.redhat.com/errata/RHSA-2026:121963",
+    "https://access.redhat.com/errata/RHSA-2026:121970",
+    "https://access.redhat.com/errata/RHSA-2026:121966"
+  ]
+}

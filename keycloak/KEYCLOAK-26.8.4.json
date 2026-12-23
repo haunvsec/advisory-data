@@ -1,0 +1,93 @@
+{
+  "id": "KEYCLOAK-26.8.4",
+  "source": "keycloak",
+  "vendor": "keycloak",
+  "title": "Keycloak 26.8.4 released",
+  "description": "Security fixes included in this Keycloak release:\n- #54413 [CVE-2026-118425] Redirect URI Domain Allowlist Bypass oidc\n- #54861 CVE-2026-28367 io.undertow:undertow-core dependencies\n- #54862 CVE-2026-28368 io.undertow:undertow-core dependencies\n- #54863 CVE-2026-28369 io.undertow:undertow-core dependencies\n- #55064 [CVE-2026-125652] Client-level mandatory PKCE is not applied to authorization codes from the login-actions entry point authentication\n- #55375 [CVE-2026-133221] Pending required actions (e.g. CONFIGURE_TOTP) bypassed by a POST to login-actions/consent without session_code authentication\n- #55376 [CVE-2026-133220] Consent completion can issue tokens after user is disabled authentication\n- #55382 [CVE-2026-133228] A client's minimum ACR is not applied when the login starts at the credential reset endpoint (Keycloak 26.8.2) authentication\n- #55383 [CVE-2026-133224] Pre-revocation ID tokens can mint fresh UMA RPTs after realm not-before authorization-services\n- #55384 [CVE-2026-133225] UMA issues fresh RPTs for disabled resource-server clients authorization-services\n- #55466 [CVE-2026-133537] Keycloak 26.8.2 UMA URI suffix matching authorization bypass authorization-services\n- #55476 [CVE-2026-133536] Disabled client redirect URI configuration still respected for post-logout redirect URIs, leading to open redirects oidc\n- #55533 [CVE-2026-136703] Admin API v2 client PUT reveals client-ID existence to unauthorized callers admin/api-v2\n- #55608 [CVE-2026-137602] Parameterized Scope User Property mapper skips the user-access check on non-username scope types, letting an authenticated user read other users' attributes ssf\n- #55787 [CVE-2026-143801] Admin REST users/count ignores per-user view filtering: an administrator with only query-users can extract e-mails, names and attribute values of users they cannot view admin/fine-grained-permissions\n- #55839 [CVE-2026-135768] Policy-selected OTP flow accepts password-only SSO authentication\n- #55910 [CVE-2026-144906] UMA ID token claims mint fresh RPTs for disabled users and expired sessions authorization-services\n- #56198 [CVE-2026-148842] Client policy flow replacement can inherit an earlier LoA authentication",
+  "published_date": "2026-12-21",
+  "modified_date": "2026-12-21",
+  "severity": null,
+  "cvss_score": null,
+  "cvss_vector": null,
+  "cwe_ids": [],
+  "impact_type": "",
+  "affected_products": [
+    {
+      "vendor": "keycloak",
+      "product": "Keycloak",
+      "version_range": "",
+      "fixed_version": "26.8.4",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-118425",
+        "CVE-2026-28367",
+        "CVE-2026-28368",
+        "CVE-2026-28369",
+        "CVE-2026-125652",
+        "CVE-2026-133221",
+        "CVE-2026-133220",
+        "CVE-2026-133228",
+        "CVE-2026-133224",
+        "CVE-2026-133225",
+        "CVE-2026-133537",
+        "CVE-2026-133536",
+        "CVE-2026-136703",
+        "CVE-2026-137602",
+        "CVE-2026-143801",
+        "CVE-2026-135768",
+        "CVE-2026-144906",
+        "CVE-2026-148842"
+      ]
+    }
+  ],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "Upgrade to Keycloak 26.8.4.",
+      "url": "https://www.keycloak.org/downloads.html"
+    }
+  ],
+  "cves": [
+    "CVE-2026-118425",
+    "CVE-2026-28367",
+    "CVE-2026-28368",
+    "CVE-2026-28369",
+    "CVE-2026-125652",
+    "CVE-2026-133221",
+    "CVE-2026-133220",
+    "CVE-2026-133228",
+    "CVE-2026-133224",
+    "CVE-2026-133225",
+    "CVE-2026-133537",
+    "CVE-2026-133536",
+    "CVE-2026-136703",
+    "CVE-2026-137602",
+    "CVE-2026-143801",
+    "CVE-2026-135768",
+    "CVE-2026-144906",
+    "CVE-2026-148842"
+  ],
+  "url": "https://www.keycloak.org/2026/12/keycloak-2684-released",
+  "references": [
+    "https://www.keycloak.org/2026/12/keycloak-2684-released",
+    "https://github.com/keycloak/keycloak/issues/54413",
+    "https://github.com/keycloak/keycloak/issues/54861",
+    "https://github.com/keycloak/keycloak/issues/54862",
+    "https://github.com/keycloak/keycloak/issues/54863",
+    "https://github.com/keycloak/keycloak/issues/55064",
+    "https://github.com/keycloak/keycloak/issues/55375",
+    "https://github.com/keycloak/keycloak/issues/55376",
+    "https://github.com/keycloak/keycloak/issues/55382",
+    "https://github.com/keycloak/keycloak/issues/55383",
+    "https://github.com/keycloak/keycloak/issues/55384",
+    "https://github.com/keycloak/keycloak/issues/55466",
+    "https://github.com/keycloak/keycloak/issues/55476",
+    "https://github.com/keycloak/keycloak/issues/55533",
+    "https://github.com/keycloak/keycloak/issues/55608",
+    "https://github.com/keycloak/keycloak/issues/55787",
+    "https://github.com/keycloak/keycloak/issues/55839",
+    "https://github.com/keycloak/keycloak/issues/55910",
+    "https://github.com/keycloak/keycloak/issues/56198"
+  ]
+}
