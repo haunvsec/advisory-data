@@ -3,10 +3,10 @@
   "source": "aws",
   "vendor": "aws",
   "title": "Aws Security Advisories - 2026-12-18",
-  "description": "Merged 4 aws security advisories published on 2026-12-18. Original advisory IDs: 2026-233-aws, 2026-234-aws, 2026-235-aws, 2026-236-aws\n\nTitles:\n- Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)\n- Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)\n- Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)\n- CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+  "description": "Merged 2 aws security advisories published on 2026-12-18. Original advisory IDs: aws-2026-12-18, aws-alas-2026-12-18\n\nTitles:\n- Aws Security Advisories - 2026-12-18",
   "published_date": "2026-12-18",
-  "modified_date": "2026-12-18",
-  "severity": null,
+  "modified_date": "2026-12-21",
+  "severity": "high",
   "cvss_score": null,
   "cvss_vector": null,
   "cwe_ids": [],
@@ -14,31 +14,21 @@
   "affected_products": [
     {
       "vendor": "aws",
-      "product": "2026-233-aws",
+      "product": "Amazon Web Services",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
       "purl": "",
       "cves": [
         "CVE-2026-155222",
-        "CVE-2026-155221"
-      ]
-    },
-    {
-      "vendor": "aws",
-      "product": "2026-234-aws",
-      "version_range": "",
-      "fixed_version": "",
-      "cpe": "",
-      "purl": "",
-      "cves": [
+        "CVE-2026-155221",
         "CVE-2026-155688",
         "CVE-2026-155687"
       ]
     },
     {
       "vendor": "aws",
-      "product": "2026-235-aws",
+      "product": "AWS FreeRTOS",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
@@ -47,38 +37,365 @@
         "CVE-2026-154234",
         "CVE-2025-11618",
         "CVE-2026-154233",
-        "CVE-2026-154235"
+        "CVE-2026-154235",
+        "CVE-2026-144287"
       ]
     },
     {
-      "vendor": "aws",
-      "product": "2026-236-aws",
+      "vendor": "al2023",
+      "product": "Aws-nitro-enclaves-cli",
       "version_range": "",
       "fixed_version": "",
       "cpe": "",
       "purl": "",
       "cves": [
-        "CVE-2026-144287"
+        "CVE-2026-123570",
+        "CVE-2026-123608"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Dotnet10.0",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-128145",
+        "CVE-2026-133284",
+        "CVE-2026-133285",
+        "CVE-2026-133289",
+        "CVE-2026-133290",
+        "CVE-2026-133291",
+        "CVE-2026-133296",
+        "CVE-2026-133297",
+        "CVE-2026-133298",
+        "CVE-2026-133299",
+        "CVE-2026-133301",
+        "CVE-2026-136567",
+        "CVE-2026-136568",
+        "CVE-2026-136570",
+        "CVE-2026-136581"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Ecs-init",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-116591",
+        "CVE-2026-128086",
+        "CVE-2026-135844",
+        "CVE-2026-61801",
+        "CVE-2026-97054"
+      ]
+    },
+    {
+      "vendor": "postgresql",
+      "product": "PostgreSQL",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-149019",
+        "CVE-2026-149020",
+        "CVE-2026-149018"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Freerdp",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-146593",
+        "CVE-2026-146594"
+      ]
+    },
+    {
+      "vendor": "apache",
+      "product": "Apache Tomcat",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-118580",
+        "CVE-2026-132614",
+        "CVE-2026-133868",
+        "CVE-2026-135103",
+        "CVE-2026-135281",
+        "CVE-2026-135329",
+        "CVE-2026-135902",
+        "CVE-2026-136450",
+        "CVE-2026-136767",
+        "CVE-2026-136824",
+        "CVE-2026-136989",
+        "CVE-2026-137115",
+        "CVE-2026-137599",
+        "CVE-2026-137918",
+        "CVE-2026-138046",
+        "CVE-2026-140028",
+        "CVE-2026-65637",
+        "CVE-2026-94232",
+        "CVE-2026-133325"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Expat",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-141596"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Kernel",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Criu",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-119614"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Kernel6.12",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Kernel6.18",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Buildah",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-111361"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Skopeo",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-111361"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Nodejs26",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-143945"
       ]
     }
   ],
-  "remediations": [],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3651 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3652 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3653 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3655 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3656 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3657 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3658 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3659 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3660 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3661 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3662 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3663 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3664 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3665 --releasever 2023.12.20261218",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3666 --releasever 2023.12.20261218",
+      "url": ""
+    }
+  ],
   "cves": [
     "CVE-2025-11618",
+    "CVE-2026-111361",
+    "CVE-2026-116591",
+    "CVE-2026-118580",
+    "CVE-2026-119614",
+    "CVE-2026-123570",
+    "CVE-2026-123608",
+    "CVE-2026-128086",
+    "CVE-2026-128145",
+    "CVE-2026-132614",
+    "CVE-2026-133284",
+    "CVE-2026-133285",
+    "CVE-2026-133289",
+    "CVE-2026-133290",
+    "CVE-2026-133291",
+    "CVE-2026-133296",
+    "CVE-2026-133297",
+    "CVE-2026-133298",
+    "CVE-2026-133299",
+    "CVE-2026-133301",
+    "CVE-2026-133325",
+    "CVE-2026-133868",
+    "CVE-2026-135103",
+    "CVE-2026-135281",
+    "CVE-2026-135329",
+    "CVE-2026-135844",
+    "CVE-2026-135902",
+    "CVE-2026-136450",
+    "CVE-2026-136567",
+    "CVE-2026-136568",
+    "CVE-2026-136570",
+    "CVE-2026-136581",
+    "CVE-2026-136767",
+    "CVE-2026-136824",
+    "CVE-2026-136989",
+    "CVE-2026-137115",
+    "CVE-2026-137599",
+    "CVE-2026-137918",
+    "CVE-2026-138046",
+    "CVE-2026-140028",
+    "CVE-2026-141596",
+    "CVE-2026-143945",
     "CVE-2026-144287",
+    "CVE-2026-145930",
+    "CVE-2026-146593",
+    "CVE-2026-146594",
+    "CVE-2026-149018",
+    "CVE-2026-149019",
+    "CVE-2026-149020",
     "CVE-2026-154233",
     "CVE-2026-154234",
     "CVE-2026-154235",
     "CVE-2026-155221",
     "CVE-2026-155222",
     "CVE-2026-155687",
-    "CVE-2026-155688"
+    "CVE-2026-155688",
+    "CVE-2026-61801",
+    "CVE-2026-65637",
+    "CVE-2026-94232",
+    "CVE-2026-97054"
   ],
   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
   "references": [
     "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
     "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
     "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
-    "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/"
+    "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3651.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3652.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3653.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3654.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3655.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3656.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3657.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3658.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3659.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3660.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3661.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3662.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3663.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3664.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3665.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3666.html"
   ]
 }
