@@ -3,7 +3,7 @@
   "source": "aws",
   "vendor": "aws",
   "title": "Aws Security Advisories - 2026-12-15",
-  "description": "Merged 4 aws security advisories published on 2026-12-15. Original advisory IDs: 2026-217-aws, 2026-218-aws, 2026-219-aws, 2026-220-aws\n\nTitles:\n- Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)\n- Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues\n- CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI\n- CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
+  "description": "Merged 2 aws security advisories published on 2026-12-15. Original advisory IDs: aws-2026-12-15, aws-alas-2026-12-15\n\nTitles:\n- Aws Security Advisories - 2026-12-15",
   "published_date": "2026-12-15",
   "modified_date": "2026-12-15",
   "severity": "high",
@@ -35,10 +35,191 @@
         "CVE-2026-151630",
         "CVE-2026-151629"
       ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Libvirt",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-119151",
+        "CVE-2026-15268"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Gstreamer1-plugins-bad-free",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-121601",
+        "CVE-2026-121611",
+        "CVE-2026-125734"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Aws-nitro-enclaves-cli",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-70622"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Iscsi-initiator-utils",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-115484",
+        "CVE-2026-115485",
+        "CVE-2026-115486"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Golang",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-97044",
+        "CVE-2026-97047",
+        "CVE-2026-97048",
+        "CVE-2026-97049",
+        "CVE-2026-97053"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "LibX11",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-94283",
+        "CVE-2026-94284",
+        "CVE-2026-94285"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Alsa-lib",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-96674"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Objectweb-asm",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-110257",
+        "CVE-2026-110258",
+        "CVE-2026-110259",
+        "CVE-2026-110260",
+        "CVE-2026-110261",
+        "CVE-2026-110262",
+        "CVE-2026-110263",
+        "CVE-2026-110270",
+        "CVE-2026-110591"
+      ]
+    },
+    {
+      "vendor": "al2023",
+      "product": "Amazon-efs-utils",
+      "version_range": "",
+      "fixed_version": "",
+      "cpe": "",
+      "purl": "",
+      "cves": [
+        "CVE-2026-134056"
+      ]
     }
   ],
-  "remediations": [],
+  "remediations": [
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3620 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3621 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3622 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3623 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3624 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3625 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3626 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3627 --releasever 2023.12.20261215",
+      "url": ""
+    },
+    {
+      "type": "Vendor Fix",
+      "description": "dnf update --advisory ALAS2023-2026-3628 --releasever 2023.12.20261215",
+      "url": ""
+    }
+  ],
   "cves": [
+    "CVE-2026-110257",
+    "CVE-2026-110258",
+    "CVE-2026-110259",
+    "CVE-2026-110260",
+    "CVE-2026-110261",
+    "CVE-2026-110262",
+    "CVE-2026-110263",
+    "CVE-2026-110270",
+    "CVE-2026-110591",
+    "CVE-2026-115484",
+    "CVE-2026-115485",
+    "CVE-2026-115486",
+    "CVE-2026-119151",
+    "CVE-2026-121601",
+    "CVE-2026-121611",
+    "CVE-2026-125734",
+    "CVE-2026-134056",
     "CVE-2026-150476",
     "CVE-2026-150477",
     "CVE-2026-150478",
@@ -51,14 +232,34 @@
     "CVE-2026-151562",
     "CVE-2026-151629",
     "CVE-2026-151630",
+    "CVE-2026-15268",
     "CVE-2026-152803",
-    "CVE-2026-152804"
+    "CVE-2026-152804",
+    "CVE-2026-70622",
+    "CVE-2026-94283",
+    "CVE-2026-94284",
+    "CVE-2026-94285",
+    "CVE-2026-96674",
+    "CVE-2026-97044",
+    "CVE-2026-97047",
+    "CVE-2026-97048",
+    "CVE-2026-97049",
+    "CVE-2026-97053"
   ],
   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
   "references": [
     "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/",
     "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/",
     "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
-    "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/"
+    "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3620.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3621.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3622.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3623.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3624.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3625.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3626.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3627.html",
+    "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3628.html"
   ]
 }
