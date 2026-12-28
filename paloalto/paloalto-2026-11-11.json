@@ -3,7 +3,7 @@
   "source": "paloalto",
   "vendor": "paloalto",
   "title": "Paloalto Security Advisories - 2026-11-11",
-  "description": "Merged 9 paloalto security advisories published on 2026-11-11. Original advisory IDs: CVE-2026-0331, CVE-2026-0330, CVE-2026-0329, CVE-2026-0328, CVE-2026-0327, CVE-2026-0326, CVE-2026-0325, CVE-2026-0324, CVE-2026-0323\n\nTitles:\n- CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability\n- CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama\n- CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability\n- CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal\n- CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect\n- CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing\n- CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability\n- CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows\n- CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability",
+  "description": "Merged 8 paloalto security advisories published on 2026-11-11. Original advisory IDs: CVE-2026-0331, CVE-2026-0330, CVE-2026-0328, CVE-2026-0327, CVE-2026-0326, CVE-2026-0325, CVE-2026-0324, CVE-2026-0323\n\nTitles:\n- CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability\n- CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama\n- CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal\n- CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect\n- CVE-2026-0326 PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing\n- CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability\n- CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows\n- CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability",
   "published_date": "2026-11-11",
   "modified_date": "2026-11-11",
   "severity": "medium",
@@ -12,14 +12,14 @@
   "cwe_ids": [
     "CWE-200",
     "CWE-94",
-    "CWE-787",
     "CWE-287",
     "CWE-426",
+    "CWE-787",
     "CWE-940",
     "CWE-266",
     "CWE-918"
   ],
-  "impact_type": "Information Disclosure; RCE; DoS; Privilege Escalation",
+  "impact_type": "Information Disclosure; RCE; Privilege Escalation",
   "affected_products": [
     {
       "vendor": "paloalto",
@@ -42,7 +42,6 @@
       "purl": "",
       "cves": [
         "CVE-2026-0331",
-        "CVE-2026-0329",
         "CVE-2026-0328",
         "CVE-2026-0327",
         "CVE-2026-0326",
@@ -58,7 +57,6 @@
       "purl": "",
       "cves": [
         "CVE-2026-0331",
-        "CVE-2026-0329",
         "CVE-2026-0328"
       ]
     },
@@ -71,7 +69,6 @@
       "purl": "",
       "cves": [
         "CVE-2026-0331",
-        "CVE-2026-0329",
         "CVE-2026-0328"
       ]
     },
@@ -84,7 +81,6 @@
       "purl": "",
       "cves": [
         "CVE-2026-0331",
-        "CVE-2026-0329",
         "CVE-2026-0328"
       ]
     },
@@ -97,7 +93,6 @@
       "purl": "",
       "cves": [
         "CVE-2026-0331",
-        "CVE-2026-0329",
         "CVE-2026-0328"
       ]
     },
@@ -110,7 +105,6 @@
       "purl": "",
       "cves": [
         "CVE-2026-0331",
-        "CVE-2026-0329",
         "CVE-2026-0327",
         "CVE-2026-0325"
       ]
@@ -123,8 +117,7 @@
       "cpe": "cpe:2.3:o:palo_alto_networks:prisma_access:*:*:*:*:*:*:*:*",
       "purl": "",
       "cves": [
-        "CVE-2026-0331",
-        "CVE-2026-0329"
+        "CVE-2026-0331"
       ]
     },
     {
@@ -135,8 +128,7 @@
       "cpe": "cpe:2.3:o:palo_alto_networks:prisma_access:*:*:*:*:*:*:*:*",
       "purl": "",
       "cves": [
-        "CVE-2026-0331",
-        "CVE-2026-0329"
+        "CVE-2026-0331"
       ]
     },
     {
@@ -502,126 +494,6 @@
     {
       "type": "Vendor Fix",
       "description": "PAN-OS 12.2: Upgrade to 12.2.4-h2 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 12.1: Upgrade to 12.1.10-h4 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 12.1: Upgrade to 12.1.7-h12 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 12.1: Upgrade to 12.1.4-h14 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.2: Upgrade to 11.2.16-h2 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.2: Upgrade to 11.2.13-h5 or 11.2.16-h2 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.2: Upgrade to 11.2.10-h18 or 11.2.16-h2 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.2: Upgrade to 11.2.7-h24 or 11.2.16-h2 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.2: Upgrade to 11.2.4-h24 or 11.2.16-h2 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.1: Upgrade to 11.1.16-h5 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.1: Upgrade to 11.1.13-h17 or 11.1.16-h5 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.1: Upgrade to 11.1.10-h37 or 11.1.16-h5 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.1: Upgrade to 11.1.7-h13 or 11.1.16-h5 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.1: Upgrade to 11.1.6-h41 or 11.1.16-h5 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 11.1: Upgrade to 11.1.4-h39 or 11.1.16-h5 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 10.2: Upgrade to 10.2.18-h14 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 10.2: Upgrade to 10.2.16-h13 or 10.2.18-h14 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 10.2: Upgrade to 10.2.13-h28 or 10.2.18-h14 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 10.2: Upgrade to 10.2.10-h43 or 10.2.18-h14 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 10.2: Upgrade to 10.2.7-h40 or 10.2.18-h14 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "All older unsupported PAN-OS versions: Upgrade to a supported fixed version.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "Prisma Access 12.1: Upgrade to 12.1.10-h4 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "Prisma Access 11.2: Upgrade to 11.2.7-h24 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "Prisma Access 10.2: Upgrade to 10.2.10-h43 or later.",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329"
-    },
-    {
-      "type": "Vendor Fix",
-      "description": "PAN-OS 12.2: Upgrade to 12.2.4-h2 or later.",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0328"
     },
     {
@@ -847,7 +719,6 @@
     "CVE-2026-0326",
     "CVE-2026-0327",
     "CVE-2026-0328",
-    "CVE-2026-0329",
     "CVE-2026-0330",
     "CVE-2026-0331"
   ],
@@ -855,7 +726,6 @@
   "references": [
     "https://security.paloaltonetworks.com/CVE-2026-0331",
     "https://security.paloaltonetworks.com/CVE-2026-0330",
-    "https://security.paloaltonetworks.com/CVE-2026-0329",
     "https://security.paloaltonetworks.com/CVE-2026-0328",
     "https://security.paloaltonetworks.com/CVE-2026-0327",
     "https://security.paloaltonetworks.com/CVE-2026-0326",
